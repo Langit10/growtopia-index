@@ -1,15 +1,17 @@
 # Growtopia Index
 
-A simple browser-based index for Growtopia worlds.
+A browser-based index for Growtopia worlds.
 
-## Included data
-- Imported and deduplicated world names from the provided chat exports.
-- Category markers: Password Door, Public Path, Public Door, Open Door, Public, and Uncategorized.
-- Lock type, favorite marker, date, and world code when a pipe-delimited code was present.
-- Personal contact details, email addresses, account passwords, API tokens, and the specifically excluded notes were omitted.
+## Data model
+Each world is parsed independently. Its own markers are preserved:
+- Favorite marker (`*`) as a separate boolean filter.
+- Access category: Password Door, Public Path, Public Door, Open Door, Public, or Uncategorized.
+- Lock type: HL, SL, BL.
+- Pipe-delimited world code where present.
+- Date.
+
+## Privacy
+Email addresses, phone numbers, account passwords, API tokens, and the specifically excluded DC Genta / `langit1206` notes are omitted. This is a public repository, so world names and any world access codes included in `worlds.json` are visible to anyone.
 
 ## Run
-Open the GitHub Pages site or serve this folder with any static web server. The app loads `worlds.json` on first visit and stores later edits in the browser's localStorage. Use Export JSON to back up edits.
-
-## Privacy notice
-This repository is public. World names and any included world access codes are visible to anyone who can view the repository. Do not store account passwords, email addresses, phone numbers, or API tokens here.
+Open `index.html` via GitHub Pages or a static web server. On first load of this data revision, the app imports `worlds.json` into browser localStorage. Later edits stay in that browser; use Export JSON for backup.
