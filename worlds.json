@@ -3,8 +3,7 @@
     "id": "arkanbro",
     "world": "ARKANBRO",
     "code": "",
-    "category": "Public Path",
-    "lock": "HL",
+    "notes": "* · public path · lock hl",
     "date": "2026-12-19",
     "favorite": true
   },
@@ -12,8 +11,7 @@
     "id": "cipavir",
     "world": "CIPAVIR",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "banyak item",
     "date": "2026-12-19",
     "favorite": false
   },
@@ -21,8 +19,7 @@
     "id": "cipkkr",
     "world": "CIPKKR",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-19",
     "favorite": false
   },
@@ -30,8 +27,7 @@
     "id": "jo60",
     "world": "JO60",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-19",
     "favorite": false
   },
@@ -39,8 +35,7 @@
     "id": "loma010",
     "world": "LOMA010",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-19",
     "favorite": false
   },
@@ -48,8 +43,7 @@
     "id": "saveeups",
     "world": "SAVEEUPS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-19",
     "favorite": false
   },
@@ -57,8 +51,7 @@
     "id": "sopuz",
     "world": "SOPUZ",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-19",
     "favorite": false
   },
@@ -66,8 +59,7 @@
     "id": "uhtom",
     "world": "UHTOM",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-19",
     "favorite": false
   },
@@ -75,8 +67,7 @@
     "id": "uhybos",
     "world": "UHYBOS",
     "code": "dery229900",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "*",
     "date": "2026-12-19",
     "favorite": true
   },
@@ -84,8 +75,7 @@
     "id": "unownp",
     "world": "UNOWNP",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door · storage",
     "date": "2026-12-19",
     "favorite": false
   },
@@ -93,8 +83,7 @@
     "id": "venzsjaya",
     "world": "VENZSJAYA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-19",
     "favorite": false
   },
@@ -102,8 +91,7 @@
     "id": "vanalu",
     "world": "VANALU",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-18",
     "favorite": false
   },
@@ -111,8 +99,7 @@
     "id": "jeniuskalo",
     "world": "JENIUSKALO",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-17",
     "favorite": false
   },
@@ -120,17 +107,23 @@
     "id": "cipkenangan",
     "world": "CIPKENANGAN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-16",
     "favorite": false
+  },
+  {
+    "id": "risss1230000",
+    "world": "RISSS1230000",
+    "code": "",
+    "notes": "* · public door · bisa diambil",
+    "date": "2026-12-16",
+    "favorite": true
   },
   {
     "id": "savegura",
     "world": "SAVEGURA",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-16",
     "favorite": false
   },
@@ -138,8 +131,7 @@
     "id": "wlsseedds",
     "world": "WLSSEEDDS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "SL",
+    "notes": "lock sl · isi dbox",
     "date": "2026-12-16",
     "favorite": false
   },
@@ -147,8 +139,7 @@
     "id": "aswll",
     "world": "ASWLL",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -156,8 +147,7 @@
     "id": "bantal13",
     "world": "BANTAL13",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -165,8 +155,7 @@
     "id": "cipmimosa",
     "world": "CIPMIMOSA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -174,8 +163,7 @@
     "id": "cmnn",
     "world": "CMNN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -183,8 +171,7 @@
     "id": "danzakun12",
     "world": "DANZAKUN12",
     "code": "danzakun11",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "*",
     "date": "2026-12-15",
     "favorite": true
   },
@@ -192,8 +179,7 @@
     "id": "dercyy",
     "world": "DERCYY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -201,8 +187,7 @@
     "id": "ditqa",
     "world": "DITQA",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -210,8 +195,7 @@
     "id": "drmahesaptr",
     "world": "DRMAHESAPTR",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -219,8 +203,7 @@
     "id": "glutoni",
     "world": "GLUTONI",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -228,8 +211,7 @@
     "id": "idinneedbgl",
     "world": "IDINNEEDBGL",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "* · public path",
     "date": "2026-12-15",
     "favorite": true
   },
@@ -237,8 +219,7 @@
     "id": "mekatukyok",
     "world": "MEKATUKYOK",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -246,8 +227,7 @@
     "id": "ngex",
     "world": "NGEX",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -255,8 +235,7 @@
     "id": "richval19",
     "world": "RICHVAL19",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -264,8 +243,7 @@
     "id": "sadolo",
     "world": "SADOLO",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -273,8 +251,7 @@
     "id": "supervey",
     "world": "SUPERVEY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -282,8 +259,7 @@
     "id": "xtiset",
     "world": "XTISET",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -291,8 +267,7 @@
     "id": "yoasix",
     "world": "YOASIX",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -300,8 +275,7 @@
     "id": "zalhost",
     "world": "ZALHOST",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -309,8 +283,7 @@
     "id": "zevan",
     "world": "ZEVAN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-15",
     "favorite": false
   },
@@ -318,8 +291,7 @@
     "id": "fancin1",
     "world": "FANCIN1",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-14",
     "favorite": false
   },
@@ -327,8 +299,7 @@
     "id": "jercipz",
     "world": "JERCIPZ",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-14",
     "favorite": false
   },
@@ -336,8 +307,7 @@
     "id": "adiosd",
     "world": "ADIOSD",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "save",
     "date": "2026-12-13",
     "favorite": false
   },
@@ -345,8 +315,7 @@
     "id": "foushyy",
     "world": "FOUSHYY",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-13",
     "favorite": false
   },
@@ -354,8 +323,7 @@
     "id": "icalmaubmw",
     "world": "ICALMAUBMW",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-13",
     "favorite": false
   },
@@ -363,8 +331,7 @@
     "id": "sulidkabuiii",
     "world": "SULIDKABUIII",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-13",
     "favorite": false
   },
@@ -372,8 +339,7 @@
     "id": "vanderaqua",
     "world": "VANDERAQUA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-13",
     "favorite": false
   },
@@ -381,8 +347,7 @@
     "id": "ojitampan",
     "world": "OJITAMPAN",
     "code": "ganteng",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door · *",
     "date": "2026-12-11",
     "favorite": true
   },
@@ -390,8 +355,7 @@
     "id": "bedulzz",
     "world": "BEDULZZ",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-09",
     "favorite": false
   },
@@ -399,8 +363,7 @@
     "id": "ffwrs",
     "world": "FFWRS",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-09",
     "favorite": false
   },
@@ -408,8 +371,7 @@
     "id": "mvr7282ks29130",
     "world": "MVR7282KS29130",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "path",
     "date": "2026-12-09",
     "favorite": false
   },
@@ -417,8 +379,7 @@
     "id": "calovv",
     "world": "CALOVV",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-06",
     "favorite": false
   },
@@ -426,8 +387,7 @@
     "id": "kpiue",
     "world": "KPIUE",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "*",
     "date": "2026-12-06",
     "favorite": true
   },
@@ -435,8 +395,7 @@
     "id": "hasilsakit",
     "world": "HASILSAKIT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "* · bisa masuk",
     "date": "2026-12-05",
     "favorite": true
   },
@@ -444,8 +403,7 @@
     "id": "imnokes",
     "world": "IMNOKES",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-05",
     "favorite": false
   },
@@ -453,8 +411,7 @@
     "id": "sitvenh2",
     "world": "SITVENH2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-12-05",
     "favorite": false
   },
@@ -462,8 +419,7 @@
     "id": "satpambgl",
     "world": "SATPAMBGL",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-04",
     "favorite": false
   },
@@ -471,8 +427,7 @@
     "id": "sippd",
     "world": "SIPPD",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-12-04",
     "favorite": false
   },
@@ -480,8 +435,7 @@
     "id": "zansukawan",
     "world": "ZANSUKAWAN",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "* · public path",
     "date": "2026-12-04",
     "favorite": true
   },
@@ -489,8 +443,7 @@
     "id": "relmaubgl",
     "world": "RELMAUBGL",
     "code": "12345",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "* · pw door",
     "date": "2026-12-03",
     "favorite": true
   },
@@ -498,8 +451,7 @@
     "id": "lenosave",
     "world": "LENOSAVE",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-27",
     "favorite": false
   },
@@ -507,8 +459,7 @@
     "id": "dimasgobgl",
     "world": "DIMASGOBGL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-25",
     "favorite": false
   },
@@ -516,8 +467,7 @@
     "id": "tacuq",
     "world": "TACUQ",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-11-25",
     "favorite": false
   },
@@ -525,8 +475,7 @@
     "id": "zumsave",
     "world": "ZUMSAVE",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-11-25",
     "favorite": false
   },
@@ -534,8 +483,7 @@
     "id": "bgcid",
     "world": "BGCID",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-11-24",
     "favorite": false
   },
@@ -543,8 +491,7 @@
     "id": "botakicikiwir",
     "world": "BOTAKICIKIWIR",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "* · public path",
     "date": "2026-11-24",
     "favorite": true
   },
@@ -552,8 +499,7 @@
     "id": "gojecip",
     "world": "GOJECIP",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-24",
     "favorite": false
   },
@@ -561,8 +507,7 @@
     "id": "homexrif",
     "world": "HOMEXRIF",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "* · public path",
     "date": "2026-11-24",
     "favorite": true
   },
@@ -570,8 +515,7 @@
     "id": "ucleb",
     "world": "UCLEB",
     "code": "memekbasahh",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "*",
     "date": "2026-11-24",
     "favorite": true
   },
@@ -579,8 +523,7 @@
     "id": "goystor3",
     "world": "GOYSTOR3",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-11-23",
     "favorite": false
   },
@@ -588,8 +531,7 @@
     "id": "savin2",
     "world": "SAVIN2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-23",
     "favorite": false
   },
@@ -597,8 +539,7 @@
     "id": "archa122",
     "world": "ARCHA122",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-11-22",
     "favorite": false
   },
@@ -606,8 +547,15 @@
     "id": "bapakpulung",
     "world": "BapakPulung",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-22",
+    "favorite": false
+  },
+  {
+    "id": "savevin2",
+    "world": "SAVEVIN2",
+    "code": "",
+    "notes": "bisa diancurin",
     "date": "2026-11-22",
     "favorite": false
   },
@@ -615,8 +563,7 @@
     "id": "raplexx",
     "world": "RAPLEXX",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "* · public path",
     "date": "2026-11-21",
     "favorite": true
   },
@@ -624,17 +571,31 @@
     "id": "bongxjh",
     "world": "BONGXJH",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-11-20",
+    "favorite": false
+  },
+  {
+    "id": "aeroxkroco12",
+    "world": "AEROXKROCO12",
+    "code": "2",
+    "notes": "*",
+    "date": "2026-11-19",
+    "favorite": true
+  },
+  {
+    "id": "akusayangpapadewa98",
+    "world": "AKUSAYANGPAPADEWA98",
+    "code": "",
+    "notes": "",
+    "date": "2026-11-19",
     "favorite": false
   },
   {
     "id": "alasiaboydekk2",
     "world": "ALASIABOYDEKK2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -642,8 +603,7 @@
     "id": "andresiatu",
     "world": "ANDRESIATU",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -651,8 +611,15 @@
     "id": "arkan12345",
     "world": "ARKAN12345",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "arkankosyak",
+    "world": "ARKANKOSYAK",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -660,8 +627,7 @@
     "id": "asekinajad",
     "world": "ASEKINAJAD",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -669,8 +635,7 @@
     "id": "azecoco",
     "world": "AZECOCO",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -678,8 +643,7 @@
     "id": "bakitobgl",
     "world": "BAKITOBGL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -687,8 +651,7 @@
     "id": "bakutobgl",
     "world": "BAKUTOBGL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -696,8 +659,15 @@
     "id": "bangkebusuk",
     "world": "BANGKEBUSUK",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "bekasikan",
+    "world": "BEKASIKAN",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -705,8 +675,7 @@
     "id": "bladewak",
     "world": "BLADEWAK",
     "code": "kontol",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -714,8 +683,7 @@
     "id": "callcenterx",
     "world": "CALLCENTERX",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -723,8 +691,7 @@
     "id": "chnzpin",
     "world": "CHNZPIN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -732,8 +699,55 @@
     "id": "cip9r",
     "world": "CIP9R",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "cipalber",
+    "world": "CIPALBER",
+    "code": "",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "cipdeuh",
+    "world": "CIPDEUH",
+    "code": "",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "cipdulule",
+    "world": "CIPDULULE",
+    "code": "",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "cipgiska",
+    "world": "CIPGISKA",
+    "code": "",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "cipzreyy",
+    "world": "CIPZREYY",
+    "code": "",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "collectorsave",
+    "world": "COLLECTORSAVE",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -741,8 +755,7 @@
     "id": "courtnet",
     "world": "COURTNET",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -750,8 +763,7 @@
     "id": "cucuzs7",
     "world": "CUCUZS7",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -759,8 +771,7 @@
     "id": "dewaaa1927",
     "world": "DEWAAA1927",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -768,8 +779,7 @@
     "id": "dvxzj",
     "world": "DVXZJ",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -777,8 +787,7 @@
     "id": "ejm1ys",
     "world": "EJM1YS",
     "code": "221003",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -786,8 +795,7 @@
     "id": "fahrislebewm",
     "world": "FAHRISLEBEWM",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -795,8 +803,23 @@
     "id": "fbpey",
     "world": "FBPEY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "flying1",
+    "world": "FLYING1",
+    "code": "",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "fnjs1",
+    "world": "FNJS1",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -804,8 +827,15 @@
     "id": "gatnessave",
     "world": "GATNESSAVE",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "gemsdaeuh",
+    "world": "GEMSDAEUH",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -813,8 +843,7 @@
     "id": "gilangwimr",
     "world": "GILANGWIMR",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -822,8 +851,7 @@
     "id": "guawilliam",
     "world": "GUAWILLIAM",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -831,8 +859,7 @@
     "id": "gutyuhjasa",
     "world": "GUTYUHJASA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -840,8 +867,7 @@
     "id": "indrasby",
     "world": "INDRASBY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -849,8 +875,7 @@
     "id": "jefsp",
     "world": "JEFSP",
     "code": "OKE",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -858,8 +883,7 @@
     "id": "ji9le",
     "world": "JI9LE",
     "code": "OKE",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -867,8 +891,7 @@
     "id": "jiwoo67",
     "world": "JIWOO67",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -876,8 +899,7 @@
     "id": "junglerbang",
     "world": "JUNGLERBANG",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -885,8 +907,7 @@
     "id": "kibobacktogt",
     "world": "KIBOBACKTOGT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -894,8 +915,15 @@
     "id": "kikirx",
     "world": "KIKIRX",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "kumila",
+    "world": "KUMILA",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -903,17 +931,23 @@
     "id": "laksmw777",
     "world": "LAKSMW777",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
+  },
+  {
+    "id": "lenher",
+    "world": "LENHER",
+    "code": "",
+    "notes": "* · public path",
+    "date": "2026-11-19",
+    "favorite": true
   },
   {
     "id": "lewats",
     "world": "LEWATS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -921,8 +955,7 @@
     "id": "liklucky",
     "world": "LIKLUCKY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -930,8 +963,23 @@
     "id": "lipazsave",
     "world": "LIPAZSAVE",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "lipazworld",
+    "world": "LIPAZWORLD",
+    "code": "",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "lurrw",
+    "world": "LURRW",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -939,8 +987,7 @@
     "id": "lynsave",
     "world": "LYNSAVE",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -948,8 +995,7 @@
     "id": "lyyiu",
     "world": "LYYIU",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -957,8 +1003,7 @@
     "id": "m1dk",
     "world": "M1DK",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -966,8 +1011,7 @@
     "id": "macha6",
     "world": "MACHA6",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -975,8 +1019,7 @@
     "id": "madsukadl",
     "world": "MADSUKADL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -984,8 +1027,7 @@
     "id": "makantidor",
     "world": "MAKANTIDOR",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -993,8 +1035,7 @@
     "id": "mantapman21",
     "world": "MANTAPMAN21",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1002,8 +1043,7 @@
     "id": "miegacoanmonyet",
     "world": "MIEGACOANMONYET",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1011,8 +1051,7 @@
     "id": "mtbdq",
     "world": "MTBDQ",
     "code": "ANJAY",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1020,8 +1059,15 @@
     "id": "namakas88",
     "world": "NAMAKAS88",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "nandosaver1321",
+    "world": "NANDOSAVER1321",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1029,8 +1075,15 @@
     "id": "ogkaguca4000",
     "world": "OGKAGUCA4000",
     "code": "71HWBS",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "oke",
+    "world": "OKE",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1038,8 +1091,7 @@
     "id": "only4ggg",
     "world": "ONLY4GGG",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1047,8 +1099,23 @@
     "id": "othww",
     "world": "OTHWW",
     "code": "LUKLUK",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "padelista",
+    "world": "PADELISTA",
+    "code": "",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "parji02",
+    "world": "PARJI02",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1056,8 +1123,7 @@
     "id": "parji2",
     "world": "PARJI2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1065,8 +1131,7 @@
     "id": "pedzx25",
     "world": "PEDZX25",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1074,8 +1139,7 @@
     "id": "pian6969",
     "world": "PIAN6969",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1083,8 +1147,7 @@
     "id": "pujituhan",
     "world": "PUJITUHAN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1092,8 +1155,15 @@
     "id": "rascok",
     "world": "RASCOK",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "reyoxd",
+    "world": "REYOXD",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1101,8 +1171,7 @@
     "id": "reyywl",
     "world": "REYYWL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1110,8 +1179,7 @@
     "id": "rqtte",
     "world": "RQTTE",
     "code": "123",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1119,8 +1187,15 @@
     "id": "sakha1",
     "world": "SAKHA1",
     "code": "1",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "sampahmamad",
+    "world": "SAMPAHMAMAD",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1128,8 +1203,7 @@
     "id": "savebiuku",
     "world": "SAVEBIUKU",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1137,8 +1211,7 @@
     "id": "savelagenn",
     "world": "SAVELAGENN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1146,8 +1219,7 @@
     "id": "savennda",
     "world": "SAVENNDA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1155,8 +1227,7 @@
     "id": "seabl",
     "world": "SEABL",
     "code": "seabl",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "*",
     "date": "2026-11-19",
     "favorite": true
   },
@@ -1164,8 +1235,7 @@
     "id": "simsonsayangmods",
     "world": "SIMSONSAYANGMODS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1173,8 +1243,15 @@
     "id": "somxsl",
     "world": "SOMXSL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "tabungandarren",
+    "world": "TABUNGANDARREN",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1182,8 +1259,15 @@
     "id": "tabungannath",
     "world": "TABUNGANNATH",
     "code": "882011",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "tami3",
+    "world": "TAMI3",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1191,8 +1275,7 @@
     "id": "tingkerbel111",
     "world": "TINGKERBEL111",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1200,8 +1283,15 @@
     "id": "ullowboy889",
     "world": "ULLOWBOY889",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "wedok969",
+    "world": "WEDOK969",
+    "code": "",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1209,8 +1299,7 @@
     "id": "wmeaa",
     "world": "WMEAA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1218,8 +1307,7 @@
     "id": "worldsvosa",
     "world": "WORLDSVOSA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1227,8 +1315,7 @@
     "id": "zandugxru",
     "world": "ZANDUGXRU",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1236,8 +1323,7 @@
     "id": "zangrowtopia",
     "world": "ZANGROWTOPIA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
     "favorite": false
   },
@@ -1245,17 +1331,111 @@
     "id": "zhilanibos",
     "world": "ZHILANIBOS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-11-19",
+    "favorite": false
+  },
+  {
+    "id": "bomjp2",
+    "world": "BOMJP2",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-12",
+    "favorite": false
+  },
+  {
+    "id": "gaswokk4000",
+    "world": "GASWOKK4000",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-12",
+    "favorite": false
+  },
+  {
+    "id": "imamads",
+    "world": "IMAMADS",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-12",
+    "favorite": false
+  },
+  {
+    "id": "mau100bgls",
+    "world": "MAU100BGLS",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-12",
+    "favorite": false
+  },
+  {
+    "id": "traa42dl",
+    "world": "TRAA42DL",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-12",
+    "favorite": false
+  },
+  {
+    "id": "traaaxpoin",
+    "world": "TRAAAXPOIN",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-12",
+    "favorite": false
+  },
+  {
+    "id": "tratoto1",
+    "world": "TRATOTO1",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-12",
+    "favorite": false
+  },
+  {
+    "id": "vapor",
+    "world": "VAPOR",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-11",
+    "favorite": false
+  },
+  {
+    "id": "varogrow",
+    "world": "VAROGROW",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-11",
+    "favorite": false
+  },
+  {
+    "id": "hafidzcomeback",
+    "world": "HAFIDZCOMEBACK",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-10",
+    "favorite": false
+  },
+  {
+    "id": "sunmatak",
+    "world": "SUNMATAK",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-10",
+    "favorite": false
+  },
+  {
+    "id": "sellgaia8989",
+    "world": "SELLGAIA8989",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-08",
     "favorite": false
   },
   {
     "id": "buat",
     "world": "buat",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-10-06",
     "favorite": false
   },
@@ -1263,8 +1443,7 @@
     "id": "penghapus",
     "world": "penghapus",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-10-06",
     "favorite": false
   },
@@ -1272,17 +1451,663 @@
     "id": "pensil",
     "world": "pensil",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-10-06",
+    "favorite": false
+  },
+  {
+    "id": "enzuwicks",
+    "world": "ENZUWICKS",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-04",
+    "favorite": false
+  },
+  {
+    "id": "hahaha",
+    "world": "HAHAHA",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-04",
+    "favorite": false
+  },
+  {
+    "id": "own",
+    "world": "own",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-04",
+    "favorite": false
+  },
+  {
+    "id": "setuqosu",
+    "world": "SETUQOSU",
+    "code": "fuel",
+    "notes": "",
+    "date": "2026-10-04",
+    "favorite": false
+  },
+  {
+    "id": "shop",
+    "world": "shop",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-04",
+    "favorite": false
+  },
+  {
+    "id": "sulapyz9-10",
+    "world": "sulapyz9-10",
+    "code": "gadz",
+    "notes": "",
+    "date": "2026-10-04",
+    "favorite": false
+  },
+  {
+    "id": "surgpakir1",
+    "world": "SURGPAKIR1",
+    "code": "surg",
+    "notes": "",
+    "date": "2026-10-04",
+    "favorite": false
+  },
+  {
+    "id": "xgme",
+    "world": "XGME",
+    "code": "GADZ/BEGRAB/NOYUN/LALABO1WA",
+    "notes": "",
+    "date": "2026-10-04",
+    "favorite": false
+  },
+  {
+    "id": "aptmsurg1",
+    "world": "APTMSURG1",
+    "code": "tools",
+    "notes": "",
+    "date": "2026-10-03",
+    "favorite": false
+  },
+  {
+    "id": "hdokophntb",
+    "world": "HDOKOPHNTB",
+    "code": "gala",
+    "notes": "save",
+    "date": "2026-10-03",
+    "favorite": false
+  },
+  {
+    "id": "juree",
+    "world": "JUREE",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-03",
+    "favorite": false
+  },
+  {
+    "id": "keryard",
+    "world": "KERYARD",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-03",
+    "favorite": false
+  },
+  {
+    "id": "krfu",
+    "world": "KRFU",
+    "code": "123455",
+    "notes": "save",
+    "date": "2026-10-03",
+    "favorite": false
+  },
+  {
+    "id": "upxei",
+    "world": "UPXEI",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-03",
+    "favorite": false
+  },
+  {
+    "id": "bosmudaherman",
+    "world": "BOSMUDAHERMAN",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-02",
+    "favorite": false
+  },
+  {
+    "id": "sahrurr",
+    "world": "SAHRURR",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-02",
+    "favorite": false
+  },
+  {
+    "id": "cangbase",
+    "world": "CANGBASE",
+    "code": "",
+    "notes": "",
+    "date": "2026-10-01",
+    "favorite": false
+  },
+  {
+    "id": "cylung",
+    "world": "CYLUNG",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-30",
+    "favorite": false
+  },
+  {
+    "id": "dhupsx",
+    "world": "DHUPSX",
+    "code": "1/2",
+    "notes": "",
+    "date": "2026-09-30",
+    "favorite": false
+  },
+  {
+    "id": "philosof",
+    "world": "PHILOSOF",
+    "code": "2",
+    "notes": "",
+    "date": "2026-09-30",
+    "favorite": false
+  },
+  {
+    "id": "savedlsiweh",
+    "world": "SAVEDLSIWEH",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-30",
+    "favorite": false
+  },
+  {
+    "id": "svenicholas",
+    "world": "SVENICHOLAS",
+    "code": "",
+    "notes": "save",
+    "date": "2026-09-30",
+    "favorite": false
+  },
+  {
+    "id": "saverridz2",
+    "world": "SAVERRIDZ2",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-28",
+    "favorite": false
+  },
+  {
+    "id": "jesenxff",
+    "world": "JESENXFF",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-27",
+    "favorite": false
+  },
+  {
+    "id": "xauusd19",
+    "world": "XAUUSD19",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-27",
+    "favorite": false
+  },
+  {
+    "id": "alkasaver-1",
+    "world": "ALKASAVER-1",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-22",
+    "favorite": false
+  },
+  {
+    "id": "feinsavedls",
+    "world": "FEINSAVEDLS",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-22",
+    "favorite": false
+  },
+  {
+    "id": "misrj2",
+    "world": "MISRJ2",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-22",
+    "favorite": false
+  },
+  {
+    "id": "omoy",
+    "world": "OMOY",
+    "code": "",
+    "notes": "public mannequin",
+    "date": "2026-09-21",
+    "favorite": false
+  },
+  {
+    "id": "akasha18",
+    "world": "AKASHA18",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-20",
+    "favorite": false
+  },
+  {
+    "id": "akasshh",
+    "world": "AKASSHH",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-20",
+    "favorite": false
+  },
+  {
+    "id": "andikasafes",
+    "world": "ANDIKASAFES",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-20",
+    "favorite": false
+  },
+  {
+    "id": "andikawisnu",
+    "world": "ANDIKAWISNU",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-20",
+    "favorite": false
+  },
+  {
+    "id": "buybglsejuk5",
+    "world": "BUYBGLSEJUK5",
+    "code": "",
+    "notes": "lock hl",
+    "date": "2026-09-20",
+    "favorite": false
+  },
+  {
+    "id": "chipeviy",
+    "world": "CHIPEVIY",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-20",
+    "favorite": false
+  },
+  {
+    "id": "gantengdoang2005",
+    "world": "GANTENGDOANG2005",
+    "code": "",
+    "notes": "public path",
+    "date": "2026-09-20",
+    "favorite": false
+  },
+  {
+    "id": "kaaaganz",
+    "world": "KAAAGANZ",
+    "code": "123",
+    "notes": "",
+    "date": "2026-09-20",
+    "favorite": false
+  },
+  {
+    "id": "revanhebat",
+    "world": "REVANHEBAT",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-20",
+    "favorite": false
+  },
+  {
+    "id": "rrstar00",
+    "world": "RRSTAR00",
+    "code": "00",
+    "notes": "",
+    "date": "2026-09-20",
+    "favorite": false
+  },
+  {
+    "id": "arkash",
+    "world": "ARKASH",
+    "code": "",
+    "notes": "save",
+    "date": "2026-09-19",
+    "favorite": false
+  },
+  {
+    "id": "graubeli",
+    "world": "GRAUBELI",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-19",
+    "favorite": false
+  },
+  {
+    "id": "savezoecuy",
+    "world": "SAVEZOECUY",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-18",
+    "favorite": false
+  },
+  {
+    "id": "savezoemania",
+    "world": "SAVEZOEMANIA",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-18",
+    "favorite": false
+  },
+  {
+    "id": "cingpat",
+    "world": "CINGPAT",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-17",
+    "favorite": false
+  },
+  {
+    "id": "kellforgt",
+    "world": "KELLFORGT",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-17",
+    "favorite": false
+  },
+  {
+    "id": "kellxpeli",
+    "world": "KELLXPELI",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-17",
+    "favorite": false
+  },
+  {
+    "id": "kellxrezs",
+    "world": "KELLXREZS",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-17",
+    "favorite": false
+  },
+  {
+    "id": "wongkekan90",
+    "world": "wongkekan90",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-17",
+    "favorite": false
+  },
+  {
+    "id": "kiboycuy",
+    "world": "KIBOYCUY",
+    "code": "1",
+    "notes": "",
+    "date": "2026-09-16",
+    "favorite": false
+  },
+  {
+    "id": "nakbalibos",
+    "world": "NAKBALIBOS",
+    "code": "123",
+    "notes": "",
+    "date": "2026-09-16",
+    "favorite": false
+  },
+  {
+    "id": "cipseci",
+    "world": "CIPSECI",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-14",
+    "favorite": false
+  },
+  {
+    "id": "finnmaouu",
+    "world": "FINNMAOUU",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-14",
+    "favorite": false
+  },
+  {
+    "id": "faravvip1-2",
+    "world": "FARAVVIP1-2",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-13",
+    "favorite": false
+  },
+  {
+    "id": "keangb",
+    "world": "KEANGB",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-13",
+    "favorite": false
+  },
+  {
+    "id": "lrtmbait",
+    "world": "LRTMBAIT",
+    "code": "1",
+    "notes": "",
+    "date": "2026-09-13",
+    "favorite": false
+  },
+  {
+    "id": "lrtmtrap",
+    "world": "LRTMTRAP",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-13",
+    "favorite": false
+  },
+  {
+    "id": "lrtmtraps",
+    "world": "LRTMTRAPS",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-13",
+    "favorite": false
+  },
+  {
+    "id": "parkiribah",
+    "world": "PARKIRIBAH",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-13",
+    "favorite": false
+  },
+  {
+    "id": "xxtinton",
+    "world": "XXTINTON",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-13",
+    "favorite": false
+  },
+  {
+    "id": "hamneverlose34000",
+    "world": "HAMNEVERLOSE34000",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-12",
+    "favorite": false
+  },
+  {
+    "id": "hamz88",
+    "world": "HAMZ88",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-12",
+    "favorite": false
+  },
+  {
+    "id": "kafisayangirin",
+    "world": "KAFISAYANGIRIN",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-12",
+    "favorite": false
+  },
+  {
+    "id": "revanbiawak",
+    "world": "REVANBIAWAK",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-09",
+    "favorite": false
+  },
+  {
+    "id": "glewo0014000",
+    "world": "GLEWO0014000",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-08",
+    "favorite": false
+  },
+  {
+    "id": "akbargilakk",
+    "world": "AKBARGILAKK",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-06",
+    "favorite": false
+  },
+  {
+    "id": "cipsentod",
+    "world": "CIPSENTOD",
+    "code": "DAFFA2010",
+    "notes": "",
+    "date": "2026-09-06",
+    "favorite": false
+  },
+  {
+    "id": "denisss111",
+    "world": "DENISSS111",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-06",
+    "favorite": false
+  },
+  {
+    "id": "peksukabgl224000",
+    "world": "PEKSUKABGL224000",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-06",
+    "favorite": false
+  },
+  {
+    "id": "dikabiru4000",
+    "world": "DIKABIRU4000",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-05",
+    "favorite": false
+  },
+  {
+    "id": "haldisempruy125",
+    "world": "HALDISEMPRUY125",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-05",
+    "favorite": false
+  },
+  {
+    "id": "hdcuy17",
+    "world": "HDCUY17",
+    "code": "GADZ",
+    "notes": "",
+    "date": "2026-09-03",
+    "favorite": false
+  },
+  {
+    "id": "jenzsv1",
+    "world": "JENZSV1",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-03",
+    "favorite": false
+  },
+  {
+    "id": "repani",
+    "world": "REPANI",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-03",
+    "favorite": false
+  },
+  {
+    "id": "erikamps",
+    "world": "ERIKAMPS",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-02",
+    "favorite": false
+  },
+  {
+    "id": "rahulrns",
+    "world": "rahulrns",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-02",
+    "favorite": false
+  },
+  {
+    "id": "riskycape",
+    "world": "RISKYCAPE",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-02",
+    "favorite": false
+  },
+  {
+    "id": "riskyworker",
+    "world": "RISKYWORKER",
+    "code": "",
+    "notes": "public",
+    "date": "2026-09-02",
+    "favorite": false
+  },
+  {
+    "id": "suzyuwu",
+    "world": "SUZYUWU",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-02",
+    "favorite": false
+  },
+  {
+    "id": "vingacor00",
+    "world": "VINGACOR00",
+    "code": "",
+    "notes": "",
+    "date": "2026-09-02",
+    "favorite": false
+  },
+  {
+    "id": "ismailrns",
+    "world": "ismailrns",
+    "code": "",
+    "notes": "",
+    "date": "2026-08-30",
+    "favorite": false
+  },
+  {
+    "id": "superk1e",
+    "world": "superk1e",
+    "code": "",
+    "notes": "",
+    "date": "2026-08-25",
     "favorite": false
   },
   {
     "id": "cipelsana",
     "world": "CIPELSANA",
     "code": "06JUNI2008",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-08-16",
     "favorite": false
   },
@@ -1290,8 +2115,7 @@
     "id": "malasbah",
     "world": "MALASBAH",
     "code": "06JUNI2008",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-08-16",
     "favorite": false
   },
@@ -1299,8 +2123,7 @@
     "id": "saveman10",
     "world": "SAVEMAN10",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-08-16",
     "favorite": false
   },
@@ -1308,8 +2131,7 @@
     "id": "ahhblock",
     "world": "AHHBLOCK",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-08-14",
     "favorite": false
   },
@@ -1317,8 +2139,7 @@
     "id": "caturpoin",
     "world": "CATURPOIN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-08-14",
     "favorite": false
   },
@@ -1326,8 +2147,7 @@
     "id": "diamin",
     "world": "diamin",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-08-14",
     "favorite": false
   },
@@ -1335,8 +2155,7 @@
     "id": "jadi",
     "world": "jadi",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-08-14",
     "favorite": false
   },
@@ -1344,8 +2163,7 @@
     "id": "zutoxds",
     "world": "ZUTOXDS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-08-01",
     "favorite": false
   },
@@ -1353,8 +2171,7 @@
     "id": "gwbsser",
     "world": "GWBSSER",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-07-28",
     "favorite": false
   },
@@ -1362,8 +2179,7 @@
     "id": "nunglist",
     "world": "nunglist",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-28",
     "favorite": false
   },
@@ -1371,8 +2187,7 @@
     "id": "pai",
     "world": "pai",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-27",
     "favorite": false
   },
@@ -1380,8 +2195,7 @@
     "id": "sbk",
     "world": "sbk",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-27",
     "favorite": false
   },
@@ -1389,8 +2203,7 @@
     "id": "dikikuru",
     "world": "DIKIKURU",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-22",
     "favorite": false
   },
@@ -1398,8 +2211,7 @@
     "id": "bnla",
     "world": "BNLA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-21",
     "favorite": false
   },
@@ -1407,8 +2219,7 @@
     "id": "mnwv303",
     "world": "MNWV303",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-21",
     "favorite": false
   },
@@ -1416,8 +2227,7 @@
     "id": "nuqel",
     "world": "NUQEL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-19",
     "favorite": false
   },
@@ -1425,8 +2235,7 @@
     "id": "sabitt",
     "world": "SABITT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-18",
     "favorite": false
   },
@@ -1434,8 +2243,7 @@
     "id": "zaqwertyuioplm",
     "world": "ZAQWERTYUIOPLM",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-18",
     "favorite": false
   },
@@ -1443,17 +2251,15 @@
     "id": "cipddx",
     "world": "CIPDDX",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-17",
     "favorite": false
   },
   {
     "id": "k4el",
-    "world": "K4EL",
+    "world": "k4el",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-16",
     "favorite": false
   },
@@ -1461,8 +2267,7 @@
     "id": "savezean12345",
     "world": "SAVEZEAN12345",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-15",
     "favorite": false
   },
@@ -1470,8 +2275,7 @@
     "id": "julianxketut",
     "world": "JULIANXKETUT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-14",
     "favorite": false
   },
@@ -1479,8 +2283,7 @@
     "id": "lewdy88",
     "world": "lewdy88",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-14",
     "favorite": false
   },
@@ -1488,8 +2291,7 @@
     "id": "discipline01",
     "world": "DISCIPLINE01",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-12",
     "favorite": false
   },
@@ -1497,8 +2299,7 @@
     "id": "ovueb",
     "world": "OVUEB",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-12",
     "favorite": false
   },
@@ -1506,8 +2307,7 @@
     "id": "ikyndraa",
     "world": "IKYNDRAA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-11",
     "favorite": false
   },
@@ -1515,8 +2315,7 @@
     "id": "indrabau",
     "world": "INDRABAU",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-11",
     "favorite": false
   },
@@ -1524,8 +2323,7 @@
     "id": "indraboys1",
     "world": "INDRABOYS1",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-11",
     "favorite": false
   },
@@ -1533,8 +2331,7 @@
     "id": "key500bgl",
     "world": "KEY500BGL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-09",
     "favorite": false
   },
@@ -1542,8 +2339,7 @@
     "id": "kizzybgl",
     "world": "KIZZYBGL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-09",
     "favorite": false
   },
@@ -1551,8 +2347,7 @@
     "id": "rvunb",
     "world": "RVUNB",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-09",
     "favorite": false
   },
@@ -1560,8 +2355,7 @@
     "id": "dyychild",
     "world": "DYYCHILD",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-07",
     "favorite": false
   },
@@ -1569,8 +2363,7 @@
     "id": "loliat",
     "world": "LOLIAT",
     "code": "06JUNI2008",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-04",
     "favorite": false
   },
@@ -1578,8 +2371,7 @@
     "id": "savedatren",
     "world": "SAVEDATREN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-07-01",
     "favorite": false
   },
@@ -1587,8 +2379,7 @@
     "id": "fandi08",
     "world": "FANDI08",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-29",
     "favorite": false
   },
@@ -1596,8 +2387,7 @@
     "id": "cipcamjus",
     "world": "CIPCAMJUS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-28",
     "favorite": false
   },
@@ -1605,8 +2395,7 @@
     "id": "cipjuscam",
     "world": "CIPJUSCAM",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-28",
     "favorite": false
   },
@@ -1614,8 +2403,7 @@
     "id": "bombompilat",
     "world": "BOMBOMPILAT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-27",
     "favorite": false
   },
@@ -1623,8 +2411,7 @@
     "id": "cipuzay",
     "world": "CIPUZAY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-27",
     "favorite": false
   },
@@ -1632,8 +2419,7 @@
     "id": "dopocip",
     "world": "DOPOCIP",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-26",
     "favorite": false
   },
@@ -1641,8 +2427,7 @@
     "id": "karrto1kbgl",
     "world": "KARRTO1KBGL",
     "code": "save",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "save",
     "date": "2026-06-26",
     "favorite": false
   },
@@ -1650,8 +2435,7 @@
     "id": "sawtopiaa",
     "world": "SAWTOPIAA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-26",
     "favorite": false
   },
@@ -1659,8 +2443,7 @@
     "id": "cipci0",
     "world": "CIPCI0",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-25",
     "favorite": false
   },
@@ -1668,8 +2451,7 @@
     "id": "dimasxstarruy",
     "world": "DIMASXSTARRUY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-25",
     "favorite": false
   },
@@ -1677,8 +2459,7 @@
     "id": "pagayo",
     "world": "PAGAYO",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-23",
     "favorite": false
   },
@@ -1686,8 +2467,7 @@
     "id": "hadiahsemz",
     "world": "HADIAHSEMZ",
     "code": "bobdela321",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-22",
     "favorite": false
   },
@@ -1695,8 +2475,7 @@
     "id": "ikywintonss",
     "world": "IKYWINTONSS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-21",
     "favorite": false
   },
@@ -1704,8 +2483,7 @@
     "id": "pejuangmods",
     "world": "PEJUANGMODS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-21",
     "favorite": false
   },
@@ -1713,8 +2491,7 @@
     "id": "sukamaingamebear",
     "world": "SUKAMAINGAMEBEAR",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-21",
     "favorite": false
   },
@@ -1722,8 +2499,7 @@
     "id": "buyahin",
     "world": "BUYAHIN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-20",
     "favorite": false
   },
@@ -1731,8 +2507,7 @@
     "id": "farmlistpadil",
     "world": "FARMLISTPADIL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-20",
     "favorite": false
   },
@@ -1740,8 +2515,7 @@
     "id": "cipsui12",
     "world": "CIPSUI12",
     "code": "KYSOFT595",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-19",
     "favorite": false
   },
@@ -1749,8 +2523,7 @@
     "id": "fadilbreak2019",
     "world": "FADILBREAK2019",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-19",
     "favorite": false
   },
@@ -1758,8 +2531,7 @@
     "id": "farmlistfadil",
     "world": "FARMLISTFADIL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-19",
     "favorite": false
   },
@@ -1767,8 +2539,7 @@
     "id": "saveyusz2",
     "world": "SAVEYUSZ2",
     "code": "YUSZGACOR",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-19",
     "favorite": false
   },
@@ -1776,8 +2547,7 @@
     "id": "abbymantiri",
     "world": "ABBYMANTIRI",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-18",
     "favorite": false
   },
@@ -1785,8 +2555,7 @@
     "id": "bimszgt",
     "world": "BIMSZGT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-18",
     "favorite": false
   },
@@ -1794,8 +2563,7 @@
     "id": "aurom",
     "world": "AUROM",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-16",
     "favorite": false
   },
@@ -1803,8 +2571,7 @@
     "id": "fikarsaver",
     "world": "FIKARSAVER",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-15",
     "favorite": false
   },
@@ -1812,8 +2579,7 @@
     "id": "garus",
     "world": "garus",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-15",
     "favorite": false
   },
@@ -1821,8 +2587,7 @@
     "id": "lokasikerlan",
     "world": "LOKASIKERLAN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-15",
     "favorite": false
   },
@@ -1830,8 +2595,7 @@
     "id": "marloeng",
     "world": "MARLOENG",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-15",
     "favorite": false
   },
@@ -1839,8 +2603,7 @@
     "id": "popocr16-18",
     "world": "popocr16-18",
     "code": "gadz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-15",
     "favorite": false
   },
@@ -1848,8 +2611,7 @@
     "id": "vikimelayang",
     "world": "VikiMelayang",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-14",
     "favorite": false
   },
@@ -1857,8 +2619,7 @@
     "id": "masabreak50k",
     "world": "MASABREAK50K",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-13",
     "favorite": false
   },
@@ -1866,8 +2627,7 @@
     "id": "massingmasa",
     "world": "MASSINGMASA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-13",
     "favorite": false
   },
@@ -1875,8 +2635,7 @@
     "id": "whjwf",
     "world": "whjwf",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-13",
     "favorite": false
   },
@@ -1884,8 +2643,7 @@
     "id": "ataasave00",
     "world": "ATAASAVE00",
     "code": "010526",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-10",
     "favorite": false
   },
@@ -1893,8 +2651,7 @@
     "id": "cipedof",
     "world": "CIPEDOF",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-10",
     "favorite": false
   },
@@ -1902,8 +2659,7 @@
     "id": "mikelsyahputraaa",
     "world": "MIKELSYAHPUTRAAA",
     "code": "",
-    "category": "Password Door",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door · save",
     "date": "2026-06-07",
     "favorite": false
   },
@@ -1911,8 +2667,7 @@
     "id": "ansar2010",
     "world": "ANSAR2010",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-06",
     "favorite": false
   },
@@ -1920,8 +2675,7 @@
     "id": "miniop",
     "world": "MINIOP",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-06",
     "favorite": false
   },
@@ -1929,8 +2683,7 @@
     "id": "minixccf",
     "world": "MINIxCCF",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-06",
     "favorite": false
   },
@@ -1938,8 +2691,7 @@
     "id": "mymedl",
     "world": "MYMEDL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-06",
     "favorite": false
   },
@@ -1947,8 +2699,7 @@
     "id": "bayanganrich",
     "world": "BAYANGANRICH",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-03",
     "favorite": false
   },
@@ -1956,8 +2707,7 @@
     "id": "mayorlevel999",
     "world": "MAYORLEVEL999",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-06-03",
     "favorite": false
   },
@@ -1965,8 +2715,7 @@
     "id": "luxynsteel",
     "world": "LUXYNSTEEL",
     "code": "",
-    "category": "Public",
-    "lock": "Tidak ditentukan",
+    "notes": "public",
     "date": "2026-05-31",
     "favorite": false
   },
@@ -1974,8 +2723,15 @@
     "id": "mandrem01",
     "world": "MANDREM01",
     "code": "8899",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-05-31",
+    "favorite": false
+  },
+  {
+    "id": "name",
+    "world": "name",
+    "code": "",
+    "notes": "save",
     "date": "2026-05-31",
     "favorite": false
   },
@@ -1983,17 +2739,23 @@
     "id": "rasyabal",
     "world": "RASYABAL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-31",
     "favorite": false
   },
   {
     "id": "kazibtc",
     "world": "KAZIBTC",
+    "code": "763899220",
+    "notes": "public path",
+    "date": "2026-05-30",
+    "favorite": false
+  },
+  {
+    "id": "teampoin",
+    "world": "teampoin",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-30",
     "favorite": false
   },
@@ -2001,8 +2763,7 @@
     "id": "cipbglbos",
     "world": "CIPBGLBOS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-28",
     "favorite": false
   },
@@ -2010,8 +2771,7 @@
     "id": "hajicangor",
     "world": "HAJICANGOR",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-28",
     "favorite": false
   },
@@ -2019,8 +2779,7 @@
     "id": "sukabglgak",
     "world": "SUKABGLGAK",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-28",
     "favorite": false
   },
@@ -2028,8 +2787,7 @@
     "id": "supraxmeledax",
     "world": "SUPRAXMELEDAX",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-28",
     "favorite": false
   },
@@ -2037,8 +2795,7 @@
     "id": "alibudi01",
     "world": "ALIBUDI01",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-26",
     "favorite": false
   },
@@ -2046,8 +2803,7 @@
     "id": "savekay7",
     "world": "SAVEKAY7",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-26",
     "favorite": false
   },
@@ -2055,8 +2811,7 @@
     "id": "bpies",
     "world": "BPIES",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "save",
     "date": "2026-05-24",
     "favorite": false
   },
@@ -2064,8 +2819,7 @@
     "id": "girrybrot",
     "world": "GIRRYBROT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-24",
     "favorite": false
   },
@@ -2073,8 +2827,7 @@
     "id": "girrycoy",
     "world": "GIRRYCOY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-24",
     "favorite": false
   },
@@ -2082,8 +2835,7 @@
     "id": "girrycoy12",
     "world": "GIRRYCOY12",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-24",
     "favorite": false
   },
@@ -2091,8 +2843,7 @@
     "id": "barudakasede",
     "world": "BARUDAKASEDE",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-21",
     "favorite": false
   },
@@ -2100,8 +2851,7 @@
     "id": "basafad",
     "world": "BASAFAD",
     "code": "",
-    "category": "Public",
-    "lock": "Tidak ditentukan",
+    "notes": "public wl · public",
     "date": "2026-05-21",
     "favorite": false
   },
@@ -2109,8 +2859,7 @@
     "id": "johnxcibai23",
     "world": "JOHNXCIBAI23",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "BL",
+    "notes": "lock bl",
     "date": "2026-05-21",
     "favorite": false
   },
@@ -2118,8 +2867,7 @@
     "id": "arsigmates",
     "world": "ARSIGMATES",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "HL",
+    "notes": "lock hl",
     "date": "2026-05-18",
     "favorite": false
   },
@@ -2127,8 +2875,7 @@
     "id": "duanpromak",
     "world": "DUANPROMAK",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-17",
     "favorite": false
   },
@@ -2136,8 +2883,7 @@
     "id": "fuliseki14",
     "world": "FULISEKI14",
     "code": "GADZ",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-17",
     "favorite": false
   },
@@ -2145,8 +2891,7 @@
     "id": "gamex969",
     "world": "GAMEX969",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-17",
     "favorite": false
   },
@@ -2154,8 +2899,7 @@
     "id": "savervancb30",
     "world": "SAVERVANCB30",
     "code": "811",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-17",
     "favorite": false
   },
@@ -2163,8 +2907,7 @@
     "id": "vancb30bgls",
     "world": "VANCB30BGLS",
     "code": "911",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-17",
     "favorite": false
   },
@@ -2172,8 +2915,7 @@
     "id": "rendibales",
     "world": "RENDIBALES",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-14",
     "favorite": false
   },
@@ -2181,8 +2923,7 @@
     "id": "azq122",
     "world": "AZQ122",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-10",
     "favorite": false
   },
@@ -2190,8 +2931,7 @@
     "id": "lukmankie24",
     "world": "Lukmankie24",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-10",
     "favorite": false
   },
@@ -2199,8 +2939,7 @@
     "id": "xregedit",
     "world": "XREGEDIT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-10",
     "favorite": false
   },
@@ -2208,8 +2947,7 @@
     "id": "akunsaveandi1",
     "world": "AKUNSAVEANDI1",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-09",
     "favorite": false
   },
@@ -2217,8 +2955,7 @@
     "id": "cipmybe",
     "world": "CIPMYBE",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-09",
     "favorite": false
   },
@@ -2226,8 +2963,7 @@
     "id": "babano",
     "world": "BABANO",
     "code": "1",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-07",
     "favorite": false
   },
@@ -2235,8 +2971,7 @@
     "id": "ciallosh-1",
     "world": "CIALLOSH-1",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-06",
     "favorite": false
   },
@@ -2244,8 +2979,7 @@
     "id": "ciallosh2-5",
     "world": "CIALLOSH2-5",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-06",
     "favorite": false
   },
@@ -2253,8 +2987,7 @@
     "id": "dlyjl",
     "world": "DLYJL",
     "code": "GOLD",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-06",
     "favorite": false
   },
@@ -2262,8 +2995,7 @@
     "id": "fzymc",
     "world": "FZYMC",
     "code": "G1-G26",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-06",
     "favorite": false
   },
@@ -2271,8 +3003,7 @@
     "id": "qezxl4000",
     "world": "QEZXL4000",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-06",
     "favorite": false
   },
@@ -2280,8 +3011,7 @@
     "id": "cepwl",
     "world": "CEPWL",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-05-05",
     "favorite": false
   },
@@ -2289,8 +3019,7 @@
     "id": "opbuy",
     "world": "OPBUY",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-05-05",
     "favorite": false
   },
@@ -2298,8 +3027,7 @@
     "id": "cipvof",
     "world": "CIPVOF",
     "code": "AJIBASO1212",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-04",
     "favorite": false
   },
@@ -2307,8 +3035,7 @@
     "id": "ciplauh",
     "world": "CIPLauH",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-02",
     "favorite": false
   },
@@ -2316,8 +3043,7 @@
     "id": "kizzycrazymc",
     "world": "KIZZYCRAZYMC",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-02",
     "favorite": false
   },
@@ -2325,8 +3051,7 @@
     "id": "cipcupcup",
     "world": "CIPCUPCUP",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-01",
     "favorite": false
   },
@@ -2334,8 +3059,7 @@
     "id": "cipluah",
     "world": "CIPLUAH",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-01",
     "favorite": false
   },
@@ -2343,8 +3067,7 @@
     "id": "cunbuki",
     "world": "CUNBUKI",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-01",
     "favorite": false
   },
@@ -2352,8 +3075,7 @@
     "id": "dozzzzzzzzzzzzzzzzzzzzzz",
     "world": "DOZZZZZZZZZZZZZZZZZZZZZZ",
     "code": "12345",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-01",
     "favorite": false
   },
@@ -2361,8 +3083,7 @@
     "id": "remasansaver",
     "world": "REMASANsaver",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-01",
     "favorite": false
   },
@@ -2370,8 +3091,7 @@
     "id": "savelamas",
     "world": "SAVELAMAS",
     "code": "12345",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-05-01",
     "favorite": false
   },
@@ -2379,8 +3099,7 @@
     "id": "akuzero1",
     "world": "akuzero1",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-29",
     "favorite": false
   },
@@ -2388,8 +3107,7 @@
     "id": "br4mgabutbgt",
     "world": "BR4MGABUTBGT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-29",
     "favorite": false
   },
@@ -2397,8 +3115,7 @@
     "id": "buypapeda2",
     "world": "BUYPAPEDA2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-29",
     "favorite": false
   },
@@ -2406,8 +3123,7 @@
     "id": "danikaza",
     "world": "DANIKAZA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "bisa masuk",
     "date": "2026-04-29",
     "favorite": false
   },
@@ -2415,8 +3131,7 @@
     "id": "lungterlibat4000",
     "world": "LUNGTERLIBAT4000",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-04-29",
     "favorite": false
   },
@@ -2424,8 +3139,7 @@
     "id": "nabilgc",
     "world": "NABILGC",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-04-29",
     "favorite": false
   },
@@ -2433,8 +3147,7 @@
     "id": "saftcome",
     "world": "SAFTCOME",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-29",
     "favorite": false
   },
@@ -2442,8 +3155,7 @@
     "id": "destianmbg",
     "world": "DESTIANMBG",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-27",
     "favorite": false
   },
@@ -2451,8 +3163,7 @@
     "id": "cipwett",
     "world": "CIPWETT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-26",
     "favorite": false
   },
@@ -2460,8 +3171,7 @@
     "id": "bataktulang",
     "world": "BATAKTULANG",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-24",
     "favorite": false
   },
@@ -2469,8 +3179,7 @@
     "id": "poinleci321",
     "world": "POINLECI321",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-24",
     "favorite": false
   },
@@ -2478,8 +3187,7 @@
     "id": "apiwwwwww",
     "world": "APIWWWWWW",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-23",
     "favorite": false
   },
@@ -2487,8 +3195,7 @@
     "id": "zakwananaklonte2",
     "world": "ZAKWANANAKLONTE2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "save",
     "date": "2026-04-23",
     "favorite": false
   },
@@ -2496,8 +3203,7 @@
     "id": "zeffakacung",
     "world": "zeffakacung",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-23",
     "favorite": false
   },
@@ -2505,8 +3211,7 @@
     "id": "birxreku",
     "world": "birxreku",
     "code": "felisia123",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2514,8 +3219,7 @@
     "id": "dapaatelasoo",
     "world": "DAPAATELASOO",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2523,8 +3227,7 @@
     "id": "iannsukasave1",
     "world": "IANNSUKASAVE1",
     "code": "",
-    "category": "Public Door",
-    "lock": "Tidak ditentukan",
+    "notes": "public door",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2532,8 +3235,7 @@
     "id": "ponibab",
     "world": "PONIBAB",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2541,8 +3243,7 @@
     "id": "pontaro",
     "world": "PONTARO",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2550,8 +3251,7 @@
     "id": "ppppeeeeiiiiuuuu",
     "world": "PPPPEEEEIIIIUUUU",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "public path · lock hl",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2559,8 +3259,7 @@
     "id": "qirlynsv",
     "world": "QIRLYNSV",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "public path · lock hl",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2568,8 +3267,7 @@
     "id": "rblx",
     "world": "rblx",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2577,8 +3275,7 @@
     "id": "s1xes",
     "world": "S1XES",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2586,8 +3283,7 @@
     "id": "save3w",
     "world": "SAVE3W",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2595,8 +3291,7 @@
     "id": "semogaberkah34745",
     "world": "SEMOGABERKAH34745",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2604,8 +3299,7 @@
     "id": "talon215899",
     "world": "Talon215899",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2613,8 +3307,7 @@
     "id": "talonsayaaaaaang",
     "world": "TalonSayaaaaaang",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2622,8 +3315,7 @@
     "id": "taxturu",
     "world": "TAXTURU",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-21",
     "favorite": false
   },
@@ -2631,8 +3323,7 @@
     "id": "sinagamarudut",
     "world": "SINAGAMARUDUT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-20",
     "favorite": false
   },
@@ -2640,8 +3331,7 @@
     "id": "rajen4",
     "world": "RAJEN4",
     "code": "2",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-18",
     "favorite": false
   },
@@ -2649,8 +3339,7 @@
     "id": "rajengacor",
     "world": "RAJENGACOR",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-18",
     "favorite": false
   },
@@ -2658,8 +3347,7 @@
     "id": "rajengacor2",
     "world": "RAJENGACOR2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-18",
     "favorite": false
   },
@@ -2667,8 +3355,7 @@
     "id": "ysybq",
     "world": "YSYBQ",
     "code": "kopliqw3p",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-18",
     "favorite": false
   },
@@ -2676,26 +3363,15 @@
     "id": "gochs4",
     "world": "GOCHS4",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-15",
-    "favorite": false
-  },
-  {
-    "id": "hud",
-    "world": "Hud",
-    "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
-    "date": "2026-04-14",
     "favorite": false
   },
   {
     "id": "icibossawit",
     "world": "ICIBOSSAWIT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-12",
     "favorite": false
   },
@@ -2703,8 +3379,7 @@
     "id": "davharmos4000",
     "world": "DAVHARMOS4000",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-11",
     "favorite": false
   },
@@ -2712,8 +3387,7 @@
     "id": "elbowm",
     "world": "ELBOWM",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-04-11",
     "favorite": false
   },
@@ -2721,8 +3395,7 @@
     "id": "atiis",
     "world": "ATIIS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-08",
     "favorite": false
   },
@@ -2730,8 +3403,7 @@
     "id": "awasbahayax",
     "world": "AWASBAHAYAX",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-08",
     "favorite": false
   },
@@ -2739,8 +3411,7 @@
     "id": "kingzommmm",
     "world": "KingZommmm",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-08",
     "favorite": false
   },
@@ -2748,8 +3419,7 @@
     "id": "ngwin250",
     "world": "NGWIN250",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-08",
     "favorite": false
   },
@@ -2757,8 +3427,7 @@
     "id": "savee1993",
     "world": "SAVEE1993",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-08",
     "favorite": false
   },
@@ -2766,8 +3435,7 @@
     "id": "wawiwzz",
     "world": "wawiwzz",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-05",
     "favorite": false
   },
@@ -2775,8 +3443,7 @@
     "id": "byopnew11",
     "world": "BYOPNEW11",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-03",
     "favorite": false
   },
@@ -2784,8 +3451,7 @@
     "id": "felixhoki777",
     "world": "FELIXHOKI777",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-04-03",
     "favorite": false
   },
@@ -2793,8 +3459,15 @@
     "id": "ferelio1222",
     "world": "FERELIO1222",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-04-03",
+    "favorite": false
+  },
+  {
+    "id": "fsngantengajaa7276",
+    "world": "FSNGANTENGAJAA7276",
+    "code": "",
+    "notes": "",
     "date": "2026-04-03",
     "favorite": false
   },
@@ -2802,8 +3475,7 @@
     "id": "fspai",
     "world": "FSPAI",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "pw door",
     "date": "2026-04-03",
     "favorite": false
   },
@@ -2811,8 +3483,7 @@
     "id": "maumandilagi",
     "world": "MAUMANDILAGI",
     "code": "",
-    "category": "Public Door",
-    "lock": "Tidak ditentukan",
+    "notes": "public door",
     "date": "2026-04-03",
     "favorite": false
   },
@@ -2820,8 +3491,7 @@
     "id": "patrisesudahafter",
     "world": "patrisesudahafter",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-03",
     "favorite": false
   },
@@ -2829,8 +3499,7 @@
     "id": "ujangsave10bgl",
     "world": "ujangsave10bgl",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-03",
     "favorite": false
   },
@@ -2838,8 +3507,7 @@
     "id": "vvvpiy",
     "world": "VVVPIY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-03",
     "favorite": false
   },
@@ -2847,8 +3515,7 @@
     "id": "yondvault",
     "world": "yondvault",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-03",
     "favorite": false
   },
@@ -2856,8 +3523,7 @@
     "id": "dedegeemesse5",
     "world": "DEDEGEEMESSE5",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-02",
     "favorite": false
   },
@@ -2865,8 +3531,7 @@
     "id": "svmayyo",
     "world": "SVMAYYO",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-04-02",
     "favorite": false
   },
@@ -2874,17 +3539,15 @@
     "id": "abilsaveni",
     "world": "ABILSAVENI",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-30",
     "favorite": false
   },
   {
     "id": "cipsawas",
     "world": "CIPSAWAS",
-    "code": "trianisa",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "code": "NIDA77",
+    "notes": "",
     "date": "2026-03-29",
     "favorite": false
   },
@@ -2892,8 +3555,7 @@
     "id": "cyzone",
     "world": "CYZONE",
     "code": "1",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-29",
     "favorite": false
   },
@@ -2901,8 +3563,7 @@
     "id": "kyruusenpai",
     "world": "KYRUUSENPAI",
     "code": "2",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-29",
     "favorite": false
   },
@@ -2910,8 +3571,7 @@
     "id": "patirsesudahafter",
     "world": "patirsesudahafter",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-29",
     "favorite": false
   },
@@ -2919,8 +3579,7 @@
     "id": "rendytakbir",
     "world": "RENDYTAKBIR",
     "code": "2008",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-25",
     "favorite": false
   },
@@ -2928,8 +3587,7 @@
     "id": "bramedvin",
     "world": "Bramedvin",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-24",
     "favorite": false
   },
@@ -2937,8 +3595,7 @@
     "id": "bimrtozx6r",
     "world": "BIMRTOZX6R",
     "code": "puki",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-23",
     "favorite": false
   },
@@ -2946,8 +3603,7 @@
     "id": "ishagem2",
     "world": "ISHAGEM2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-23",
     "favorite": false
   },
@@ -2955,17 +3611,31 @@
     "id": "ishalg",
     "world": "ISHALG",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-23",
+    "favorite": false
+  },
+  {
+    "id": "hoster",
+    "world": "hoster",
+    "code": "",
+    "notes": "",
+    "date": "2026-03-22",
+    "favorite": false
+  },
+  {
+    "id": "takeiyan",
+    "world": "TAKEIYAN",
+    "code": "11042006",
+    "notes": "",
+    "date": "2026-03-22",
     "favorite": false
   },
   {
     "id": "cipamiy",
     "world": "CIPAMIY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-18",
     "favorite": false
   },
@@ -2973,8 +3643,7 @@
     "id": "giokenaband",
     "world": "giokenaband",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-03-18",
     "favorite": false
   },
@@ -2982,8 +3651,7 @@
     "id": "nazlegalonly",
     "world": "NAZLEGALONLY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-18",
     "favorite": false
   },
@@ -2991,8 +3659,7 @@
     "id": "samsulkece",
     "world": "SAMSULKECE",
     "code": "150508",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-18",
     "favorite": false
   },
@@ -3000,8 +3667,7 @@
     "id": "sayangiren",
     "world": "SAYANGIREN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-18",
     "favorite": false
   },
@@ -3009,8 +3675,7 @@
     "id": "jusendal25",
     "world": "JUSENDAL25",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "HL",
+    "notes": "lock hl",
     "date": "2026-03-17",
     "favorite": false
   },
@@ -3018,8 +3683,7 @@
     "id": "pepekzx",
     "world": "PEPEKZX",
     "code": "",
-    "category": "Open Door",
-    "lock": "Tidak ditentukan",
+    "notes": "open door",
     "date": "2026-03-17",
     "favorite": false
   },
@@ -3027,8 +3691,7 @@
     "id": "radilsave",
     "world": "RADILSAVE",
     "code": "",
-    "category": "Open Door",
-    "lock": "Tidak ditentukan",
+    "notes": "open door",
     "date": "2026-03-17",
     "favorite": false
   },
@@ -3036,8 +3699,7 @@
     "id": "cipsei22",
     "world": "cipsei22",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-03-14",
     "favorite": false
   },
@@ -3045,8 +3707,7 @@
     "id": "filfah",
     "world": "filfah",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-14",
     "favorite": false
   },
@@ -3054,8 +3715,7 @@
     "id": "hajisubur2331",
     "world": "hajisubur2331",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-14",
     "favorite": false
   },
@@ -3063,8 +3723,7 @@
     "id": "aldosipetani33",
     "world": "AldoSipetani33",
     "code": "",
-    "category": "Public Door",
-    "lock": "Tidak ditentukan",
+    "notes": "public door",
     "date": "2026-03-10",
     "favorite": false
   },
@@ -3072,8 +3731,7 @@
     "id": "jasonong08",
     "world": "JASONONG08",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "HL",
+    "notes": "lock hl",
     "date": "2026-03-10",
     "favorite": false
   },
@@ -3081,8 +3739,7 @@
     "id": "prayforbgl",
     "world": "PrayForBgl",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-10",
     "favorite": false
   },
@@ -3090,8 +3747,7 @@
     "id": "zareyes1",
     "world": "ZAREYES1",
     "code": "",
-    "category": "Public",
-    "lock": "Tidak ditentukan",
+    "notes": "public wl · public",
     "date": "2026-03-10",
     "favorite": false
   },
@@ -3099,17 +3755,23 @@
     "id": "gtbideposs",
     "world": "gtbideposs",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-07",
+    "favorite": false
+  },
+  {
+    "id": "mqdhm",
+    "world": "mqdhm",
+    "code": "2",
+    "notes": "",
+    "date": "2026-03-05",
     "favorite": false
   },
   {
     "id": "sambasaver",
     "world": "sambasaver",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-03-01",
     "favorite": false
   },
@@ -3117,8 +3779,7 @@
     "id": "saverbimmm1201029",
     "world": "saverbimmm1201029",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-23",
     "favorite": false
   },
@@ -3126,8 +3787,7 @@
     "id": "denxhuge11",
     "world": "DENXHUGE11",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-22",
     "favorite": false
   },
@@ -3135,8 +3795,7 @@
     "id": "unjatkanung",
     "world": "UnjatKanung",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-22",
     "favorite": false
   },
@@ -3144,17 +3803,23 @@
     "id": "vs9n",
     "world": "Vs9n",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-22",
     "favorite": false
   },
   {
-    "id": "world",
-    "world": "world",
+    "id": "bimbima",
+    "world": "BimBima",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-02-21",
+    "favorite": false
+  },
+  {
+    "id": "whenyh1bgl",
+    "world": "whenyh1bgl",
+    "code": "",
+    "notes": "",
     "date": "2026-02-21",
     "favorite": false
   },
@@ -3162,8 +3827,7 @@
     "id": "banktuan4",
     "world": "BANKTUAN4",
     "code": "LANGGZ",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-19",
     "favorite": false
   },
@@ -3171,8 +3835,7 @@
     "id": "dwiwell33-35",
     "world": "DWIWELL33-35",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-19",
     "favorite": false
   },
@@ -3180,8 +3843,7 @@
     "id": "erikawell2",
     "world": "erikawell2",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-18",
     "favorite": false
   },
@@ -3189,8 +3851,7 @@
     "id": "hachigbc4-5",
     "world": "hachigbc4-5",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-18",
     "favorite": false
   },
@@ -3198,8 +3859,7 @@
     "id": "hohoj",
     "world": "Hohoj",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-18",
     "favorite": false
   },
@@ -3207,8 +3867,7 @@
     "id": "labuhm",
     "world": "labuhm",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-18",
     "favorite": false
   },
@@ -3216,8 +3875,7 @@
     "id": "litegbc84-85",
     "world": "LITEGBC84-85",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-18",
     "favorite": false
   },
@@ -3225,8 +3883,7 @@
     "id": "litegbc92",
     "world": "litegbc92",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-18",
     "favorite": false
   },
@@ -3234,8 +3891,7 @@
     "id": "lutgbc14-15",
     "world": "lutgbc14-15",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-18",
     "favorite": false
   },
@@ -3243,8 +3899,7 @@
     "id": "rtzgbc20k3",
     "world": "RTZGBC20K3",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-18",
     "favorite": false
   },
@@ -3252,8 +3907,7 @@
     "id": "sheeygbcs29-30",
     "world": "SHEEYGBCS29-30",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-18",
     "favorite": false
   },
@@ -3261,8 +3915,7 @@
     "id": "tawois3",
     "world": "tawois3",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-18",
     "favorite": false
   },
@@ -3270,8 +3923,7 @@
     "id": "xvval5-6",
     "world": "XVVAL5-6",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-18",
     "favorite": false
   },
@@ -3279,8 +3931,7 @@
     "id": "binjaystorage1",
     "world": "BINJAYSTORAGE1",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "SL",
+    "notes": "lock sl",
     "date": "2026-02-17",
     "favorite": false
   },
@@ -3288,8 +3939,7 @@
     "id": "darat170",
     "world": "DARAT170",
     "code": "12345",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-17",
     "favorite": false
   },
@@ -3297,8 +3947,7 @@
     "id": "tapjoylekku",
     "world": "TAPJOYLEKKU",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-17",
     "favorite": false
   },
@@ -3306,8 +3955,7 @@
     "id": "birzeus",
     "world": "BIRZEUS",
     "code": "felisia123",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-15",
     "favorite": false
   },
@@ -3315,8 +3963,7 @@
     "id": "canyuuvoy",
     "world": "CANYUUVOY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-15",
     "favorite": false
   },
@@ -3324,8 +3971,7 @@
     "id": "cilrom",
     "world": "CILROM",
     "code": "BAGASKARA12",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-15",
     "favorite": false
   },
@@ -3333,8 +3979,7 @@
     "id": "inishuxz",
     "world": "INISHUXZ",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-15",
     "favorite": false
   },
@@ -3342,8 +3987,7 @@
     "id": "akidsv",
     "world": "AKIDSV",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-14",
     "favorite": false
   },
@@ -3351,8 +3995,7 @@
     "id": "ubox21",
     "world": "UBOX21",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-14",
     "favorite": false
   },
@@ -3360,8 +4003,7 @@
     "id": "cipkow",
     "world": "CIPKOW",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-02-13",
     "favorite": false
   },
@@ -3369,8 +4011,7 @@
     "id": "dknnns",
     "world": "DKNNNS",
     "code": "123",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-13",
     "favorite": false
   },
@@ -3378,8 +4019,7 @@
     "id": "apinmaupepek",
     "world": "apinmaupepek",
     "code": "321",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-12",
     "favorite": false
   },
@@ -3387,8 +4027,7 @@
     "id": "aripbtc",
     "world": "ARIPBTC",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-12",
     "favorite": false
   },
@@ -3396,8 +4035,7 @@
     "id": "ariphere",
     "world": "ARIPHERE",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-12",
     "favorite": false
   },
@@ -3405,8 +4043,7 @@
     "id": "aripxcaroline",
     "world": "ARIPXCAROLINE",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-12",
     "favorite": false
   },
@@ -3414,8 +4051,7 @@
     "id": "babaanem21",
     "world": "BABAANEM21",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-12",
     "favorite": false
   },
@@ -3423,8 +4059,7 @@
     "id": "cipco1",
     "world": "cipco1",
     "code": "123",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-12",
     "favorite": false
   },
@@ -3432,8 +4067,7 @@
     "id": "cipajo2",
     "world": "CIPAJO2",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-02-11",
     "favorite": false
   },
@@ -3441,17 +4075,23 @@
     "id": "cipini222",
     "world": "CIPINI222",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-11",
+    "favorite": false
+  },
+  {
+    "id": "bthelaina",
+    "world": "BTHELAINA",
+    "code": "85198825918",
+    "notes": "",
+    "date": "2026-02-09",
     "favorite": false
   },
   {
     "id": "d1ags",
     "world": "D1AGS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-08",
     "favorite": false
   },
@@ -3459,8 +4099,7 @@
     "id": "ditcoli",
     "world": "DITCOLI",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-08",
     "favorite": false
   },
@@ -3468,8 +4107,7 @@
     "id": "ajuira",
     "world": "AJUIRA",
     "code": "AJUI2323",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-06",
     "favorite": false
   },
@@ -3477,8 +4115,7 @@
     "id": "gabtaxi",
     "world": "GABTAXI",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-02-06",
     "favorite": false
   },
@@ -3486,8 +4123,7 @@
     "id": "ciphet",
     "world": "CIPHET",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-05",
     "favorite": false
   },
@@ -3495,8 +4131,7 @@
     "id": "mikcu81",
     "world": "mikcu81",
     "code": "mikcu81",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-04",
     "favorite": false
   },
@@ -3504,8 +4139,7 @@
     "id": "saver112233",
     "world": "SAVER112233",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-04",
     "favorite": false
   },
@@ -3513,8 +4147,7 @@
     "id": "cipdik8",
     "world": "cipdik8",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-03",
     "favorite": false
   },
@@ -3522,8 +4155,7 @@
     "id": "denniz71",
     "world": "denniz71",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-02-03",
     "favorite": false
   },
@@ -3531,17 +4163,23 @@
     "id": "ptmabi",
     "world": "PTMABI",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-03",
+    "favorite": false
+  },
+  {
+    "id": "cipdik6-10",
+    "world": "CIPDIK6-10",
+    "code": "9999999999",
+    "notes": "",
+    "date": "2026-02-01",
     "favorite": false
   },
   {
     "id": "cipdik7",
     "world": "CIPDIK7",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-02-01",
     "favorite": false
   },
@@ -3549,8 +4187,7 @@
     "id": "gqiby",
     "world": "gqiby",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-01",
     "favorite": false
   },
@@ -3558,8 +4195,7 @@
     "id": "rakarevaldi",
     "world": "rakarevaldi",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-02-01",
     "favorite": false
   },
@@ -3567,8 +4203,15 @@
     "id": "aldojtb1",
     "world": "ALDOJTB1",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2026-01-31",
+    "favorite": false
+  },
+  {
+    "id": "live",
+    "world": "live",
+    "code": "",
+    "notes": "",
     "date": "2026-01-31",
     "favorite": false
   },
@@ -3576,8 +4219,7 @@
     "id": "pokoi",
     "world": "POKOI",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-01-31",
     "favorite": false
   },
@@ -3585,26 +4227,23 @@
     "id": "batakgoyangkali",
     "world": "BATAKGOYANGKALI",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-30",
     "favorite": false
   },
   {
     "id": "cip2dlpls",
     "world": "CIP2DLPLS",
-    "code": "SUHENDAR18",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "code": "POLSUHEN15",
+    "notes": "",
     "date": "2026-01-30",
     "favorite": false
   },
   {
     "id": "geiwa",
     "world": "GEIWA",
-    "code": "MEMEKBASAH",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "code": "MEMEK",
+    "notes": "",
     "date": "2026-01-30",
     "favorite": false
   },
@@ -3612,8 +4251,7 @@
     "id": "hujan05",
     "world": "HUJAN05",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-30",
     "favorite": false
   },
@@ -3621,8 +4259,7 @@
     "id": "rizcom",
     "world": "rizcom",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-30",
     "favorite": false
   },
@@ -3630,8 +4267,7 @@
     "id": "saverkimak",
     "world": "SAVERKIMAK",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-30",
     "favorite": false
   },
@@ -3639,8 +4275,7 @@
     "id": "hujan01",
     "world": "HUJAN01",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-29",
     "favorite": false
   },
@@ -3648,8 +4283,7 @@
     "id": "hujan02",
     "world": "HUJAN02",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-29",
     "favorite": false
   },
@@ -3657,8 +4291,7 @@
     "id": "suxa7",
     "world": "SUXA7",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-01-29",
     "favorite": false
   },
@@ -3666,8 +4299,7 @@
     "id": "laukset",
     "world": "LAUKSET",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-28",
     "favorite": false
   },
@@ -3675,8 +4307,7 @@
     "id": "lauksot",
     "world": "LAUKSOT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-28",
     "favorite": false
   },
@@ -3684,8 +4315,7 @@
     "id": "runooy",
     "world": "RUNOOY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-28",
     "favorite": false
   },
@@ -3693,8 +4323,7 @@
     "id": "sifabot23",
     "world": "SIFABOT23",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-28",
     "favorite": false
   },
@@ -3702,8 +4331,7 @@
     "id": "sifacb21",
     "world": "SIFACB21",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-28",
     "favorite": false
   },
@@ -3711,8 +4339,7 @@
     "id": "dauskaya4000",
     "world": "dauskaya4000",
     "code": "dauskaya",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-27",
     "favorite": false
   },
@@ -3720,8 +4347,7 @@
     "id": "trianlahwell",
     "world": "trianlahwell",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-27",
     "favorite": false
   },
@@ -3729,8 +4355,7 @@
     "id": "teamontop12",
     "world": "TEAMONTOP12",
     "code": "1",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-25",
     "favorite": false
   },
@@ -3738,8 +4363,7 @@
     "id": "jokiyasa",
     "world": "jokiyasa",
     "code": "puki",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-24",
     "favorite": false
   },
@@ -3747,8 +4371,7 @@
     "id": "sdg17",
     "world": "sdg17",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-01-23",
     "favorite": false
   },
@@ -3756,8 +4379,7 @@
     "id": "genzahro",
     "world": "genzahro",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-22",
     "favorite": false
   },
@@ -3765,8 +4387,7 @@
     "id": "hsnv",
     "world": "HSNV",
     "code": "67890",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-22",
     "favorite": false
   },
@@ -3774,8 +4395,7 @@
     "id": "hsnv9",
     "world": "HSNV9",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-22",
     "favorite": false
   },
@@ -3783,8 +4403,7 @@
     "id": "rbpsv15",
     "world": "rbpsv15",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-22",
     "favorite": false
   },
@@ -3792,26 +4411,15 @@
     "id": "yulibreak1",
     "world": "YULIBREAK1",
     "code": "noleakpls77",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-22",
-    "favorite": false
-  },
-  {
-    "id": "izinserius999x",
-    "world": "izinserius999x",
-    "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
-    "date": "2026-01-20",
     "favorite": false
   },
   {
     "id": "arifmemek",
     "world": "arifmemek",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-19",
     "favorite": false
   },
@@ -3819,8 +4427,7 @@
     "id": "batakbisa",
     "world": "batakbisa",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-19",
     "favorite": false
   },
@@ -3828,8 +4435,7 @@
     "id": "batakbisayok",
     "world": "batakbisayok",
     "code": "batak12345",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-19",
     "favorite": false
   },
@@ -3837,8 +4443,7 @@
     "id": "hasyiyah",
     "world": "HASYIYAH",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-01-19",
     "favorite": false
   },
@@ -3846,8 +4451,7 @@
     "id": "kiaimuppp",
     "world": "KIAIMUPPP",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-19",
     "favorite": false
   },
@@ -3855,8 +4459,7 @@
     "id": "natamagt",
     "world": "natamagt",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-19",
     "favorite": false
   },
@@ -3864,8 +4467,7 @@
     "id": "qonlow",
     "world": "qonlow",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-19",
     "favorite": false
   },
@@ -3873,8 +4475,7 @@
     "id": "savegoden",
     "world": "SAVEGODEN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-19",
     "favorite": false
   },
@@ -3882,8 +4483,7 @@
     "id": "sayangbglmia",
     "world": "sayangbglmia",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-19",
     "favorite": false
   },
@@ -3891,8 +4491,7 @@
     "id": "uhwoqy",
     "world": "UHWOQY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-19",
     "favorite": false
   },
@@ -3900,8 +4499,7 @@
     "id": "genkasi",
     "world": "GENKASI",
     "code": "1",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-18",
     "favorite": false
   },
@@ -3909,8 +4507,7 @@
     "id": "pecaizin",
     "world": "PECAIZIN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-18",
     "favorite": false
   },
@@ -3918,8 +4515,7 @@
     "id": "carllek5-7",
     "world": "carllek5-7",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-16",
     "favorite": false
   },
@@ -3927,8 +4523,7 @@
     "id": "fengshui45",
     "world": "fengshui45",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-16",
     "favorite": false
   },
@@ -3936,8 +4531,7 @@
     "id": "kimakx4",
     "world": "kimakx4",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-16",
     "favorite": false
   },
@@ -3945,8 +4539,7 @@
     "id": "loijairi3",
     "world": "LOIJAIRI3",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-16",
     "favorite": false
   },
@@ -3954,8 +4547,7 @@
     "id": "santaybangkuh",
     "world": "santaybangkuh",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-16",
     "favorite": false
   },
@@ -3963,8 +4555,7 @@
     "id": "sengala7",
     "world": "sengala7",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-16",
     "favorite": false
   },
@@ -3972,8 +4563,7 @@
     "id": "sengals18",
     "world": "sengals18",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-16",
     "favorite": false
   },
@@ -3981,8 +4571,7 @@
     "id": "emannxqu",
     "world": "emannxqu",
     "code": "201017",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-15",
     "favorite": false
   },
@@ -3990,8 +4579,7 @@
     "id": "zeltamewing",
     "world": "ZELTAMEWING",
     "code": "201017",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-15",
     "favorite": false
   },
@@ -3999,8 +4587,7 @@
     "id": "tuanbgl3",
     "world": "tuanbgl3",
     "code": "G2727",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-13",
     "favorite": false
   },
@@ -4008,8 +4595,7 @@
     "id": "fabdevilz",
     "world": "fabdevilz",
     "code": "ajg",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-11",
     "favorite": false
   },
@@ -4017,8 +4603,7 @@
     "id": "luminorate34",
     "world": "LUMINORATE34",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-11",
     "favorite": false
   },
@@ -4026,8 +4611,7 @@
     "id": "mauza29",
     "world": "mauza29",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-11",
     "favorite": false
   },
@@ -4035,8 +4619,7 @@
     "id": "verensurgpack28-35",
     "world": "VERENSURGPACK28-35",
     "code": "TAIANDRE",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-11",
     "favorite": false
   },
@@ -4044,8 +4627,7 @@
     "id": "cipcyoo",
     "world": "cipcyoo",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-08",
     "favorite": false
   },
@@ -4053,8 +4635,7 @@
     "id": "jamauldin",
     "world": "jamauldin",
     "code": "jamal",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-08",
     "favorite": false
   },
@@ -4062,8 +4643,7 @@
     "id": "piananakbaik",
     "world": "PIANANAKBAIK",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-07",
     "favorite": false
   },
@@ -4071,8 +4651,7 @@
     "id": "saverief27",
     "world": "saverief27",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-07",
     "favorite": false
   },
@@ -4080,8 +4659,7 @@
     "id": "gasciprat",
     "world": "GASCIPRAT",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-01-06",
     "favorite": false
   },
@@ -4089,8 +4667,7 @@
     "id": "ripbencimods",
     "world": "ripbencimods",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-05",
     "favorite": false
   },
@@ -4098,8 +4675,7 @@
     "id": "save2705",
     "world": "save2705",
     "code": "2705",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-05",
     "favorite": false
   },
@@ -4107,8 +4683,7 @@
     "id": "cbavril",
     "world": "cbavril",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-01",
     "favorite": false
   },
@@ -4116,8 +4691,7 @@
     "id": "e20104000",
     "world": "E20104000",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-01",
     "favorite": false
   },
@@ -4125,8 +4699,7 @@
     "id": "jomblobukanmiskin",
     "world": "jomblobukanmiskin",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-01",
     "favorite": false
   },
@@ -4134,8 +4707,7 @@
     "id": "kyrine33",
     "world": "KYRINE33",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-01-01",
     "favorite": false
   },
@@ -4143,8 +4715,7 @@
     "id": "punjul22",
     "world": "punjul22",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-01",
     "favorite": false
   },
@@ -4152,8 +4723,7 @@
     "id": "punyabangyoga",
     "world": "PUNYABANGYOGA",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2026-01-01",
     "favorite": false
   },
@@ -4161,8 +4731,7 @@
     "id": "punyakekuatansuper",
     "world": "punyakekuatansuper",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-01",
     "favorite": false
   },
@@ -4170,8 +4739,7 @@
     "id": "storepixui",
     "world": "STOREPIXUI",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-01",
     "favorite": false
   },
@@ -4179,8 +4747,7 @@
     "id": "tinnanaksmk",
     "world": "tinnanaksmk",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2026-01-01",
     "favorite": false
   },
@@ -4188,8 +4755,7 @@
     "id": "cipbaok2",
     "world": "cipbaok2",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2025-12-31",
     "favorite": false
   },
@@ -4197,8 +4763,7 @@
     "id": "cipbige",
     "world": "cipbige",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-31",
     "favorite": false
   },
@@ -4206,8 +4771,7 @@
     "id": "gosavevell",
     "world": "gosavevell",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-31",
     "favorite": false
   },
@@ -4215,8 +4779,7 @@
     "id": "mikel9292",
     "world": "mikel9292",
     "code": "",
-    "category": "Public Path",
-    "lock": "Tidak ditentukan",
+    "notes": "public path",
     "date": "2025-12-31",
     "favorite": false
   },
@@ -4224,8 +4787,7 @@
     "id": "prabuajaa",
     "world": "prabuajaa",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-31",
     "favorite": false
   },
@@ -4233,8 +4795,7 @@
     "id": "vansulap",
     "world": "vansulap",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-31",
     "favorite": false
   },
@@ -4242,8 +4803,7 @@
     "id": "yanjtb",
     "world": "YANJTB",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-31",
     "favorite": false
   },
@@ -4251,8 +4811,7 @@
     "id": "ciyananakubisof",
     "world": "ciyananakubisof",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-30",
     "favorite": false
   },
@@ -4260,8 +4819,7 @@
     "id": "denopgasak",
     "world": "denopgasak",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-30",
     "favorite": false
   },
@@ -4269,8 +4827,7 @@
     "id": "faizalenak",
     "world": "FAIZALENAK",
     "code": "ENAKENAK",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-30",
     "favorite": false
   },
@@ -4278,8 +4835,7 @@
     "id": "nandowithmichie",
     "world": "NANDOWITHMICHIE",
     "code": "4",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-30",
     "favorite": false
   },
@@ -4287,17 +4843,15 @@
     "id": "sukabgl12",
     "world": "SUKABGL12",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-30",
     "favorite": false
   },
   {
     "id": "jatos1",
     "world": "jatos1",
-    "code": "kalam2121",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "code": "2",
+    "notes": "",
     "date": "2025-12-29",
     "favorite": false
   },
@@ -4305,8 +4859,7 @@
     "id": "cipesal",
     "world": "cipesal",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-27",
     "favorite": false
   },
@@ -4314,8 +4867,7 @@
     "id": "haichal10",
     "world": "haichal10",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-27",
     "favorite": false
   },
@@ -4323,8 +4875,7 @@
     "id": "momoza969",
     "world": "Momoza969",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-27",
     "favorite": false
   },
@@ -4332,8 +4883,7 @@
     "id": "notprogtp",
     "world": "notprogtp",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-27",
     "favorite": false
   },
@@ -4341,8 +4891,7 @@
     "id": "pencariberkahh4000",
     "world": "pencariberkahh4000",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-27",
     "favorite": false
   },
@@ -4350,8 +4899,7 @@
     "id": "sukayano4000",
     "world": "SUKAYANO4000",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-27",
     "favorite": false
   },
@@ -4359,8 +4907,7 @@
     "id": "jawanolimit",
     "world": "Jawanolimit",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-26",
     "favorite": false
   },
@@ -4368,8 +4915,7 @@
     "id": "save223311",
     "world": "save223311",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-26",
     "favorite": false
   },
@@ -4377,8 +4923,7 @@
     "id": "savemendo",
     "world": "savemendo",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-26",
     "favorite": false
   },
@@ -4386,8 +4931,7 @@
     "id": "andoloseall",
     "world": "andoloseall",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-25",
     "favorite": false
   },
@@ -4395,8 +4939,7 @@
     "id": "cidjull",
     "world": "cidjull",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-25",
     "favorite": false
   },
@@ -4404,8 +4947,7 @@
     "id": "faxsegalanya",
     "world": "faxsegalanya",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-25",
     "favorite": false
   },
@@ -4413,8 +4955,7 @@
     "id": "nepalpahlawan",
     "world": "nepalpahlawan",
     "code": "ATAS",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-25",
     "favorite": false
   },
@@ -4422,8 +4963,7 @@
     "id": "adakahyangkeras",
     "world": "adakahyangkeras",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-24",
     "favorite": false
   },
@@ -4431,8 +4971,7 @@
     "id": "antoknibosz",
     "world": "antoknibosz",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-24",
     "favorite": false
   },
@@ -4440,8 +4979,7 @@
     "id": "cidanfarm",
     "world": "CIDANFARM",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-24",
     "favorite": false
   },
@@ -4449,8 +4987,7 @@
     "id": "cipdiv1",
     "world": "cipdiv1",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-24",
     "favorite": false
   },
@@ -4458,17 +4995,15 @@
     "id": "jareta",
     "world": "jareta",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-24",
     "favorite": false
   },
   {
     "id": "ljpnf",
     "world": "LJPNF",
-    "code": "LANGGZ",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "code": "LANGIT",
+    "notes": "",
     "date": "2025-12-24",
     "favorite": false
   },
@@ -4476,8 +5011,7 @@
     "id": "nailongtzy",
     "world": "NAILONGTZY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-24",
     "favorite": false
   },
@@ -4485,8 +5019,7 @@
     "id": "bahlilmmk",
     "world": "bahlilmmk",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-23",
     "favorite": false
   },
@@ -4494,8 +5027,7 @@
     "id": "dilanxgt1",
     "world": "dilanxgt1",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-23",
     "favorite": false
   },
@@ -4503,8 +5035,7 @@
     "id": "meissaver",
     "world": "meissaver",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-22",
     "favorite": false
   },
@@ -4512,8 +5043,7 @@
     "id": "saverpasy4001",
     "world": "saverpasy4001",
     "code": "12345",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-22",
     "favorite": false
   },
@@ -4521,8 +5051,7 @@
     "id": "depotok",
     "world": "depotok",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-21",
     "favorite": false
   },
@@ -4530,8 +5059,7 @@
     "id": "jagoanriyan",
     "world": "jagoanriyan",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-21",
     "favorite": false
   },
@@ -4539,8 +5067,7 @@
     "id": "dammberusaha",
     "world": "DAMMBERUSAHA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-20",
     "favorite": false
   },
@@ -4548,8 +5075,7 @@
     "id": "elmalaparrbgl4000",
     "world": "ELMALAPARRBGL4000",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-20",
     "favorite": false
   },
@@ -4557,8 +5083,7 @@
     "id": "lalagus",
     "world": "lalagus",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-20",
     "favorite": false
   },
@@ -4566,8 +5091,7 @@
     "id": "networkdirts",
     "world": "NETWORKDIRTS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-20",
     "favorite": false
   },
@@ -4575,8 +5099,7 @@
     "id": "powerzal",
     "world": "POWERZAL",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-20",
     "favorite": false
   },
@@ -4584,8 +5107,7 @@
     "id": "rasya76apel",
     "world": "rasya76apel",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-20",
     "favorite": false
   },
@@ -4593,8 +5115,7 @@
     "id": "sccdd",
     "world": "sccdd",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-20",
     "favorite": false
   },
@@ -4602,8 +5123,15 @@
     "id": "celzsave",
     "world": "celzsave",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2025-12-19",
+    "favorite": false
+  },
+  {
+    "id": "cipgwks",
+    "world": "cipgwks",
+    "code": "31120109",
+    "notes": "",
     "date": "2025-12-19",
     "favorite": false
   },
@@ -4611,8 +5139,7 @@
     "id": "cipjawixs",
     "world": "cipjawixs",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-19",
     "favorite": false
   },
@@ -4620,8 +5147,7 @@
     "id": "cippwp",
     "world": "CIPPWP",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-19",
     "favorite": false
   },
@@ -4629,8 +5155,7 @@
     "id": "riygti",
     "world": "RIYGTI",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-19",
     "favorite": false
   },
@@ -4638,8 +5163,7 @@
     "id": "alexneedbgls",
     "world": "alexneedbgls",
     "code": "pepek",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-18",
     "favorite": false
   },
@@ -4647,8 +5171,7 @@
     "id": "lukoncol",
     "world": "lukoncol",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-18",
     "favorite": false
   },
@@ -4656,8 +5179,7 @@
     "id": "xizoka10",
     "world": "xizoka10",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-18",
     "favorite": false
   },
@@ -4665,8 +5187,7 @@
     "id": "ptacad",
     "world": "PTACAD",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-17",
     "favorite": false
   },
@@ -4674,8 +5195,7 @@
     "id": "widisukakamul4000",
     "world": "widisukakamul4000",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-17",
     "favorite": false
   },
@@ -4683,8 +5203,7 @@
     "id": "kochokz",
     "world": "kochokz",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-16",
     "favorite": false
   },
@@ -4692,8 +5211,7 @@
     "id": "ogudgandolgt",
     "world": "ogudgandolgt",
     "code": "atas",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-16",
     "favorite": false
   },
@@ -4701,8 +5219,39 @@
     "id": "ajuisaver",
     "world": "AJUISAVER",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2025-12-15",
+    "favorite": false
+  },
+  {
+    "id": "dikaxcc",
+    "world": "dikaxcc",
+    "code": "",
+    "notes": "",
+    "date": "2025-12-15",
+    "favorite": false
+  },
+  {
+    "id": "kamarasdfghjkl",
+    "world": "KAMARASDFGHJKL",
+    "code": "",
+    "notes": "",
+    "date": "2025-12-15",
+    "favorite": false
+  },
+  {
+    "id": "lampora",
+    "world": "lampora",
+    "code": "",
+    "notes": "",
+    "date": "2025-12-15",
+    "favorite": false
+  },
+  {
+    "id": "lampora1",
+    "world": "lampora1",
+    "code": "",
+    "notes": "",
     "date": "2025-12-15",
     "favorite": false
   },
@@ -4710,8 +5259,7 @@
     "id": "facalibamya",
     "world": "FACALIBAMYA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-14",
     "favorite": false
   },
@@ -4719,8 +5267,7 @@
     "id": "rehanbjm10",
     "world": "REHANBJM10",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-14",
     "favorite": false
   },
@@ -4728,8 +5275,7 @@
     "id": "ardhisave",
     "world": "ARDHISAVE",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-13",
     "favorite": false
   },
@@ -4737,8 +5283,7 @@
     "id": "arkdk",
     "world": "ARKDK",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-13",
     "favorite": false
   },
@@ -4746,8 +5291,7 @@
     "id": "cipxivu",
     "world": "cipxivu",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-13",
     "favorite": false
   },
@@ -4755,8 +5299,7 @@
     "id": "hancip2",
     "world": "HANCIP2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-13",
     "favorite": false
   },
@@ -4764,8 +5307,7 @@
     "id": "seangtx",
     "world": "SEANGTX",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-13",
     "favorite": false
   },
@@ -4773,8 +5315,7 @@
     "id": "serplun",
     "world": "SERPLUN",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-13",
     "favorite": false
   },
@@ -4782,8 +5323,7 @@
     "id": "akmaltx",
     "world": "AKMALTX",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-12",
     "favorite": false
   },
@@ -4791,8 +5331,7 @@
     "id": "makancor4000",
     "world": "makancor4000",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-12",
     "favorite": false
   },
@@ -4800,8 +5339,7 @@
     "id": "oxvaxslimpro2",
     "world": "oxvaxslimpro2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-12",
     "favorite": false
   },
@@ -4809,8 +5347,7 @@
     "id": "arlepo9",
     "world": "ARLEPO9",
     "code": "000",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4818,8 +5355,7 @@
     "id": "buugfs14001",
     "world": "BUUGFS14001",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4827,8 +5363,7 @@
     "id": "chrlssipetani28",
     "world": "CHRLSSIPETANI28",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4836,8 +5371,7 @@
     "id": "cipcip61",
     "world": "CIPCIP61",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4845,8 +5379,7 @@
     "id": "cipdlyn",
     "world": "CIPDLYN",
     "code": "adhli99",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4854,8 +5387,7 @@
     "id": "iwakchiko",
     "world": "iwakchiko",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4863,8 +5395,7 @@
     "id": "ness666",
     "world": "ness666",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4872,8 +5403,7 @@
     "id": "poqiks",
     "world": "POQIKS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4881,8 +5411,7 @@
     "id": "poreror",
     "world": "POREROR",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4890,8 +5419,7 @@
     "id": "sachilow",
     "world": "SACHILOW",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4899,8 +5427,7 @@
     "id": "silemahlembut",
     "world": "SILEMAHLEMBUT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4908,8 +5435,7 @@
     "id": "yayangrowtopia",
     "world": "YAYANGROWTOPIA",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-11",
     "favorite": false
   },
@@ -4917,8 +5443,7 @@
     "id": "davekose",
     "world": "davekose",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-10",
     "favorite": false
   },
@@ -4926,8 +5451,7 @@
     "id": "davemarah",
     "world": "davemarah",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-10",
     "favorite": false
   },
@@ -4935,8 +5459,7 @@
     "id": "klyxgtsaver2",
     "world": "KLYXGTSAVER2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-10",
     "favorite": false
   },
@@ -4944,8 +5467,7 @@
     "id": "sapinew",
     "world": "Sapinew",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-10",
     "favorite": false
   },
@@ -4953,8 +5475,7 @@
     "id": "sevbay",
     "world": "SEVBAY",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-10",
     "favorite": false
   },
@@ -4962,8 +5483,7 @@
     "id": "briannn911",
     "world": "BRIANNN911",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-09",
     "favorite": false
   },
@@ -4971,8 +5491,7 @@
     "id": "hajisodek",
     "world": "HAJISODEK",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-09",
     "favorite": false
   },
@@ -4980,8 +5499,7 @@
     "id": "svekml",
     "world": "SVEKML",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-09",
     "favorite": false
   },
@@ -4989,8 +5507,15 @@
     "id": "adam",
     "world": "adam",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2025-12-08",
+    "favorite": false
+  },
+  {
+    "id": "miza20bgl",
+    "world": "miza20bgl",
+    "code": "",
+    "notes": "",
     "date": "2025-12-08",
     "favorite": false
   },
@@ -4998,8 +5523,15 @@
     "id": "nick",
     "world": "nick",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
+    "date": "2025-12-08",
+    "favorite": false
+  },
+  {
+    "id": "semogajadipemain",
+    "world": "SEMOGAJADIPEMAIN",
+    "code": "7210102008",
+    "notes": "",
     "date": "2025-12-08",
     "favorite": false
   },
@@ -5007,8 +5539,7 @@
     "id": "cipyak1",
     "world": "CIPYAK1",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-06",
     "favorite": false
   },
@@ -5016,8 +5547,7 @@
     "id": "pinfan4000",
     "world": "PINFAN4000",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-06",
     "favorite": false
   },
@@ -5025,8 +5555,7 @@
     "id": "ksnesnogaut",
     "world": "KSNESNOGAUT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-05",
     "favorite": false
   },
@@ -5034,8 +5563,7 @@
     "id": "ksnesnogaut5",
     "world": "KSNESNOGAUT5",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-05",
     "favorite": false
   },
@@ -5043,8 +5571,7 @@
     "id": "nahevas",
     "world": "NAHEVAS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-04",
     "favorite": false
   },
@@ -5052,8 +5579,7 @@
     "id": "cipcuk01",
     "world": "CIPCUK01",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-02",
     "favorite": false
   },
@@ -5061,8 +5587,7 @@
     "id": "tomskib",
     "world": "TomSkib",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-02",
     "favorite": false
   },
@@ -5070,8 +5595,7 @@
     "id": "velsave4",
     "world": "VelSave4",
     "code": "Langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-02",
     "favorite": false
   },
@@ -5079,8 +5603,7 @@
     "id": "zajqt",
     "world": "ZAJQT",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-02",
     "favorite": false
   },
@@ -5088,8 +5611,7 @@
     "id": "sssssss",
     "world": "SSSSSSS",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-12-01",
     "favorite": false
   },
@@ -5097,8 +5619,7 @@
     "id": "cipgboy",
     "world": "cipgboy",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-30",
     "favorite": false
   },
@@ -5106,8 +5627,7 @@
     "id": "fanykka",
     "world": "fanykka",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-30",
     "favorite": false
   },
@@ -5115,8 +5635,7 @@
     "id": "savekev2",
     "world": "savekev2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-30",
     "favorite": false
   },
@@ -5124,8 +5643,7 @@
     "id": "traplpg",
     "world": "traplpg",
     "code": "hee",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-30",
     "favorite": false
   },
@@ -5133,8 +5651,7 @@
     "id": "venzzy123",
     "world": "venzzy123",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-30",
     "favorite": false
   },
@@ -5142,8 +5659,7 @@
     "id": "arsustrsave12",
     "world": "ARSUSTRSAVE12",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-29",
     "favorite": false
   },
@@ -5151,8 +5667,7 @@
     "id": "metsave2",
     "world": "metsave2",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-29",
     "favorite": false
   },
@@ -5160,8 +5675,7 @@
     "id": "metsave3",
     "world": "metsave3",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-29",
     "favorite": false
   },
@@ -5169,8 +5683,7 @@
     "id": "metsave4",
     "world": "metsave4",
     "code": "langgz",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-29",
     "favorite": false
   },
@@ -5178,8 +5691,7 @@
     "id": "nikocinta",
     "world": "nikocinta",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-29",
     "favorite": false
   },
@@ -5187,8 +5699,7 @@
     "id": "raksave1234",
     "world": "Raksave1234",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-29",
     "favorite": false
   },
@@ -5196,8 +5707,7 @@
     "id": "restukuda",
     "world": "restukuda",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-29",
     "favorite": false
   },
@@ -5205,8 +5715,7 @@
     "id": "savegoluboy",
     "world": "savegoluboy",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-29",
     "favorite": false
   },
@@ -5214,8 +5723,7 @@
     "id": "tuanmudadtw",
     "world": "Tuanmudadtw",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-29",
     "favorite": false
   },
@@ -5223,8 +5731,7 @@
     "id": "breakdhafin",
     "world": "breakdhafin",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-28",
     "favorite": false
   },
@@ -5232,8 +5739,7 @@
     "id": "bjreme20",
     "world": "bjreme20",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-26",
     "favorite": false
   },
@@ -5241,8 +5747,7 @@
     "id": "efegem1",
     "world": "efegem1",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-26",
     "favorite": false
   },
@@ -5250,8 +5755,7 @@
     "id": "abdurdewa",
     "world": "abdurdewa",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-25",
     "favorite": false
   },
@@ -5259,8 +5763,7 @@
     "id": "abdvg",
     "world": "ABDVG",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-25",
     "favorite": false
   },
@@ -5268,8 +5771,7 @@
     "id": "kuz1kan0",
     "world": "KUZ1KAN0",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-25",
     "favorite": false
   },
@@ -5277,8 +5779,7 @@
     "id": "kuz1kan04000",
     "world": "KUZ1KAN04000",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-25",
     "favorite": false
   },
@@ -5286,8 +5787,7 @@
     "id": "maulsteal",
     "world": "maulsteal",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-25",
     "favorite": false
   },
@@ -5295,8 +5795,7 @@
     "id": "owkp",
     "world": "owkp",
     "code": "1234",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-25",
     "favorite": false
   },
@@ -5304,8 +5803,7 @@
     "id": "sabillose",
     "world": "sabillose",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-25",
     "favorite": false
   },
@@ -5313,8 +5811,7 @@
     "id": "savemar01",
     "world": "savemar01",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-25",
     "favorite": false
   },
@@ -5322,8 +5819,7 @@
     "id": "sinusi",
     "world": "sinusi",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-25",
     "favorite": false
   },
@@ -5331,8 +5827,7 @@
     "id": "asuiback15",
     "world": "asuiback15",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-24",
     "favorite": false
   },
@@ -5340,8 +5835,7 @@
     "id": "d3j6l7y8e3",
     "world": "D3J6L7Y8E3",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-24",
     "favorite": false
   },
@@ -5349,8 +5843,7 @@
     "id": "dayat111",
     "world": "dayat111",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-24",
     "favorite": false
   },
@@ -5358,8 +5851,7 @@
     "id": "dayatganteng",
     "world": "dayatganteng",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-24",
     "favorite": false
   },
@@ -5367,8 +5859,7 @@
     "id": "muenusta",
     "world": "muenusta",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-24",
     "favorite": false
   },
@@ -5376,8 +5867,7 @@
     "id": "rejauuu",
     "world": "rejauuu",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-24",
     "favorite": false
   },
@@ -5385,8 +5875,7 @@
     "id": "elrok",
     "world": "ELROK",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-23",
     "favorite": false
   },
@@ -5394,8 +5883,7 @@
     "id": "hayahuyu",
     "world": "Hayahuyu",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-22",
     "favorite": false
   },
@@ -5403,8 +5891,7 @@
     "id": "saverhanz1",
     "world": "SAVERHANZ1",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-22",
     "favorite": false
   },
@@ -5412,8 +5899,7 @@
     "id": "xbo6",
     "world": "xbo6",
     "code": "",
-    "category": "Uncategorized",
-    "lock": "Tidak ditentukan",
+    "notes": "",
     "date": "2025-11-22",
     "favorite": false
   }
